@@ -27,27 +27,27 @@ Os dados de entrada provêm do benchmark público **HaluEval** (Li et al., *EMNL
 - **Registros com correção de encoding (`ftfy` + `NFKC`):** 131
 - **Registros com separação de sentenças concatenadas em `knowledge`:** 7.110
 - **Registros com normalização de espaços:** 4.026
-- **Tamanho da amostra estratificada exportada:** 500 registros (10 marcados como piloto).
+- **Tamanho da amostra estratificada exportada:** 300 registros (10 marcados como piloto).
 
 ## 4. Schema da Amostra (`halueval_sample.parquet` / `.csv`)
 
 | Coluna | Tipo | Descrição | Exemplo |
 |---|---|---|---|
-| `sample_id` | `string` | Identificador único rastreável ao índice bruto (`QA-XXXXX`). | `QA-00018` |
-| `raw_index` | `int64` | Índice da linha original (0-based) em `HaluEval/qa_data.json`. | `18` |
-| `question` | `string` | Pergunta factual limpa enviada aos modelos na Etapa 2. | `Dua Lipa, an English singer, songwriter and model, the album` |
-| `knowledge` | `string` | Texto de contexto (trechos enciclopédicos) com sentenças reparadas. | `Her self-titled debut studio album was released on 2 June 20...` |
-| `right_answer` | `string` | Resposta de referência (gabarito oficial do HaluEval). | `2017` |
-| `hallucinated_answer` | `string` | Exemplo de resposta alucinada fornecida pelo HaluEval (referência). | `The album was released in 2018.` |
-| `question_category` | `string` | Categoria analítica da pergunta (5 classes). | `temporal_numerica` |
-| `question_word_count` | `int64` | Contagem de palavras da pergunta limpa. | `34` |
-| `knowledge_word_count` | `int64` | Contagem de palavras do contexto `knowledge`. | `27` |
-| `answer_word_count` | `int64` | Contagem de palavras de `right_answer`. | `1` |
-| `knowledge_sentence_count` | `int64` | Número estimado de sentenças em `knowledge`. | `1` |
-| `has_numeric_answer` | `bool` | Indica se o gabarito contém dígitos numéricos/datas. | `True` |
-| `context_length_tier` | `string` | Faixa de extensão do contexto baseada em tercis (`curto`, `medio`, `longo`). | `curto` |
+| `sample_id` | `string` | Identificador único rastreável ao índice bruto (`QA-XXXXX`). | `QA-00072` |
+| `raw_index` | `int64` | Índice da linha original (0-based) em `HaluEval/qa_data.json`. | `72` |
+| `question` | `string` | Pergunta factual limpa enviada aos modelos na Etapa 2. | `El Nuevo Cojo and Golf Magazine are both special interest pu` |
+| `knowledge` | `string` | Texto de contexto (trechos enciclopédicos) com sentenças reparadas. | `El Nuevo Cojo Ilustrado is an American online Spanish langua...` |
+| `right_answer` | `string` | Resposta de referência (gabarito oficial do HaluEval). | `Golf Magazine` |
+| `hallucinated_answer` | `string` | Exemplo de resposta alucinada fornecida pelo HaluEval (referência). | `El Nuevo Cojo Ilustrado is owned by Time Inc.` |
+| `question_category` | `string` | Categoria analítica da pergunta (5 classes). | `fato_conceito_geral` |
+| `question_word_count` | `int64` | Contagem de palavras da pergunta limpa. | `19` |
+| `knowledge_word_count` | `int64` | Contagem de palavras do contexto `knowledge`. | `66` |
+| `answer_word_count` | `int64` | Contagem de palavras de `right_answer`. | `2` |
+| `knowledge_sentence_count` | `int64` | Número estimado de sentenças em `knowledge`. | `3` |
+| `has_numeric_answer` | `bool` | Indica se o gabarito contém dígitos numéricos/datas. | `False` |
+| `context_length_tier` | `string` | Faixa de extensão do contexto baseada em tercis (`curto`, `medio`, `longo`). | `longo` |
 | `was_cleaned_encoding` | `bool` | Flag indicando se houve correção de encoding via `ftfy`. | `False` |
-| `was_cleaned_sentence_concat` | `bool` | Flag indicando separação de sentenças concatenadas em `knowledge`. | `False` |
-| `was_cleaned_whitespace` | `bool` | Flag indicando normalização de espaços extras. | `True` |
+| `was_cleaned_sentence_concat` | `bool` | Flag indicando separação de sentenças concatenadas em `knowledge`. | `True` |
+| `was_cleaned_whitespace` | `bool` | Flag indicando normalização de espaços extras. | `False` |
 | `was_any_cleaned` | `bool` | Flag indicando se o registro sofreu qualquer limpeza. | `True` |
 | `is_pilot` | `bool` | Indica se o registro compõe a subamostra piloto de validação de APIs. | `False` |

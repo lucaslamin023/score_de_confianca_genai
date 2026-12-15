@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-15T03:45:22.403964+00:00",
+    "generated_at_utc": "2026-12-15T20:29:56.760039+00:00",
     "source_file": "HaluEval/qa_data.json",
-    "sample_size": 500,
+    "sample_size": 300,
     "pilot_size": 10,
     "random_seed": 42
   },
@@ -122,35 +122,35 @@
         "segmento": "comparacao_escolha",
         "populacao_n": 1830,
         "populacao_pct": 18.3,
-        "amostra_n": 92,
-        "amostra_pct": 18.4
+        "amostra_n": 55,
+        "amostra_pct": 18.33
       },
       {
         "segmento": "entidade_pessoa_local",
         "populacao_n": 1331,
         "populacao_pct": 13.31,
-        "amostra_n": 66,
-        "amostra_pct": 13.2
+        "amostra_n": 40,
+        "amostra_pct": 13.33
       },
       {
         "segmento": "fato_conceito_geral",
         "populacao_n": 4608,
         "populacao_pct": 46.08,
-        "amostra_n": 230,
+        "amostra_n": 138,
         "amostra_pct": 46.0
       },
       {
         "segmento": "temporal_numerica",
         "populacao_n": 1540,
         "populacao_pct": 15.4,
-        "amostra_n": 77,
-        "amostra_pct": 15.4
+        "amostra_n": 46,
+        "amostra_pct": 15.33
       },
       {
         "segmento": "verificacao_binaria",
         "populacao_n": 691,
         "populacao_pct": 6.91,
-        "amostra_n": 35,
+        "amostra_n": 21,
         "amostra_pct": 7.0
       }
     ],
@@ -159,22 +159,22 @@
         "segmento": "curto",
         "populacao_n": 3394,
         "populacao_pct": 33.94,
-        "amostra_n": 170,
-        "amostra_pct": 34.0
+        "amostra_n": 101,
+        "amostra_pct": 33.67
       },
       {
         "segmento": "longo",
         "populacao_n": 3253,
         "populacao_pct": 32.53,
-        "amostra_n": 163,
-        "amostra_pct": 32.6
+        "amostra_n": 98,
+        "amostra_pct": 32.67
       },
       {
         "segmento": "medio",
         "populacao_n": 3353,
         "populacao_pct": 33.53,
-        "amostra_n": 167,
-        "amostra_pct": 33.4
+        "amostra_n": 101,
+        "amostra_pct": 33.67
       }
     ]
   },

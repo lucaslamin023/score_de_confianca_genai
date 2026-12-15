@@ -445,7 +445,7 @@ def _hamilton_allocation(counts: dict[str, int], total_target: int) -> dict[str,
 
 
 def stratified_sample_qa(
-    df: pd.DataFrame, sample_size: int = 500, pilot_size: int = 10, seed: int = 42
+    df: pd.DataFrame, sample_size: int = 300, pilot_size: int = 10, seed: int = 42
 ) -> pd.DataFrame:
     """Seleciona amostra estratificada por categoria e faixa de contexto, marcando subamostra piloto."""
     rng = np.random.default_rng(seed)
@@ -670,7 +670,7 @@ def write_outputs(
 
 
 def run_pipeline(
-    project_root: Path, sample_size: int = 500, pilot_size: int = 10, seed: int = 42
+    project_root: Path, sample_size: int = 300, pilot_size: int = 10, seed: int = 42
 ) -> dict[str, Any]:
     """Orquestra auditoria, limpeza, amostragem estratificada e exportação."""
     halueval_dir = project_root / "HaluEval"
@@ -707,7 +707,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Etapa 1: Auditoria, limpeza e amostragem estratificada do HaluEval."
     )
-    parser.add_argument("--sample-size", type=int, default=500, help="Tamanho da amostra principal.")
+    parser.add_argument("--sample-size", type=int, default=300, help="Tamanho da amostra principal.")
     parser.add_argument("--pilot-size", type=int, default=10, help="Tamanho da subamostra piloto.")
     parser.add_argument("--seed", type=int, default=42, help="Semente aleatória para reprodutibilidade.")
     args = parser.parse_args()
