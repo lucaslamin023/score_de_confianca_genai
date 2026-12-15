@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-12-15T03:45:22.403964+00:00",
+    "source_file": "HaluEval/qa_data.json",
+    "sample_size": 500,
+    "pilot_size": 10,
+    "random_seed": 42
+  },
+  "roccc_assessment": {
+    "Reliable (Confiável)": "Dataset acadêmico amplamente citado (EMNLP 2023), construído a partir da Wikipedia/HotpotQA, OpenDialKG, CNN/DailyMail e consultas reais ao ChatGPT, com validação humana em subconjuntos.",
+    "Original (Original)": "Benchmark publicado originalmente pelo grupo RUCAIBox (Renmin University of China), com fonte rastreável e código público.",
+    "Comprehensive (Abrangente)": "Cobre 34.507 exemplos em 4 tarefas distintas (QA, Diálogo, Sumarização e Consultas Gerais), permitindo segmentação por categoria de pergunta e tamanho de contexto.",
+    "Current (Atual)": "Publicado em 2023; adequado para avaliar conhecimento enciclopédico estável e grounding em contexto, embora não cubra eventos posteriores a 2023 nem jargões internos proprietários.",
+    "Cited (Citado)": "Licença MIT com citação formal disponível (Li et al., HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models, EMNLP 2023)."
+  },
+  "raw_inventory": {
+    "qa_data.json": {
+      "tamanho_mb": 5.88,
+      "total_registros": 10000,
+      "colunas": [
+        "knowledge",
+        "question",
+        "right_answer",
+        "hallucinated_answer"
+      ],
+      "campos_vazios_total": 0,
+      "campos_vazios_por_coluna": {
+        "knowledge": 0,
+        "question": 0,
+        "right_answer": 0,
+        "hallucinated_answer": 0
+      },
+      "espacos_inicio_fim": 4046,
+      "espacos_multiplos": 402,
+      "mojibake_detectado": 1,
+      "sentencas_concatenadas": 7107
+    },
+    "dialogue_data.json": {
+      "tamanho_mb": 6.66,
+      "total_registros": 10000,
+      "colunas": [
+        "knowledge",
+        "dialogue_history",
+        "right_response",
+        "hallucinated_response"
+      ],
+      "campos_vazios_total": 0,
+      "campos_vazios_por_coluna": {
+        "knowledge": 0,
+        "dialogue_history": 0,
+        "right_response": 0,
+        "hallucinated_response": 0
+      },
+      "espacos_inicio_fim": 11480,
+      "espacos_multiplos": 6033,
+      "mojibake_detectado": 0,
+      "sentencas_concatenadas": 111
+    },
+    "summarization_data.json": {
+      "tamanho_mb": 44.82,
+      "total_registros": 10000,
+      "colunas": [
+        "document",
+        "right_summary",
+        "hallucinated_summary"
+      ],
+      "campos_vazios_total": 0,
+      "campos_vazios_por_coluna": {
+        "document": 0,
+        "right_summary": 0,
+        "hallucinated_summary": 0
+      },
+      "espacos_inicio_fim": 20022,
+      "espacos_multiplos": 3334,
+      "mojibake_detectado": 6,
+      "sentencas_concatenadas": 123
+    },
+    "general_data.json": {
+      "tamanho_mb": 3.15,
+      "total_registros": 4507,
+      "colunas": [
+        "ID",
+        "user_query",
+        "chatgpt_response",
+        "hallucination",
+        "hallucination_spans"
+      ],
+      "campos_vazios_total": 1,
+      "campos_vazios_por_coluna": {
+        "ID": 1,
+        "user_query": 0,
+        "chatgpt_response": 0,
+        "hallucination": 0,
+        "hallucination_spans": 0
+      },
+      "espacos_inicio_fim": 13,
+      "espacos_multiplos": 261,
+      "mojibake_detectado": 0,
+      "sentencas_concatenadas": 0,
+      "distribuicao_hallucination": {
+        "no": 3692,
+        "yes": 815
+      },
+      "taxa_alucinacao_pct": 18.08,
+      "ids_duplicados": 1
+    }
+  },
+  "qa_cleaning_summary": {
+    "total_inicial": 10000,
+    "total_valido": 10000,
+    "removidos_vazios": 0,
+    "removidos_duplicados": 0,
+    "removidos_gabarito_ambiguo": 0,
+    "registros_com_encoding_corrigido": 131,
+    "registros_com_sentencas_separadas": 7110,
+    "registros_com_espacos_normalizados": 4026,
+    "registros_com_qualquer_limpeza": 8585
+  },
+  "stratification_comparison": {
+    "question_category": [
+      {
+        "segmento": "comparacao_escolha",
+        "populacao_n": 1830,
+        "populacao_pct": 18.3,
+        "amostra_n": 92,
+        "amostra_pct": 18.4
+      },
+      {
+        "segmento": "entidade_pessoa_local",
+        "populacao_n": 1331,
+        "populacao_pct": 13.31,
+        "amostra_n": 66,
+        "amostra_pct": 13.2
+      },
+      {
+        "segmento": "fato_conceito_geral",
+        "populacao_n": 4608,
+        "populacao_pct": 46.08,
+        "amostra_n": 230,
+        "amostra_pct": 46.0
+      },
+      {
+        "segmento": "temporal_numerica",
+        "populacao_n": 1540,
+        "populacao_pct": 15.4,
+        "amostra_n": 77,
+        "amostra_pct": 15.4
+      },
+      {
+        "segmento": "verificacao_binaria",
+        "populacao_n": 691,
+        "populacao_pct": 6.91,
+        "amostra_n": 35,
+        "amostra_pct": 7.0
+      }
+    ],
+    "context_length_tier": [
+      {
+        "segmento": "curto",
+        "populacao_n": 3394,
+        "populacao_pct": 33.94,
+        "amostra_n": 170,
+        "amostra_pct": 34.0
+      },
+      {
+        "segmento": "longo",
+        "populacao_n": 3253,
+        "populacao_pct": 32.53,
+        "amostra_n": 163,
+        "amostra_pct": 32.6
+      },
+      {
+        "segmento": "medio",
+        "populacao_n": 3353,
+        "populacao_pct": 33.53,
+        "amostra_n": 167,
+        "amostra_pct": 33.4
+      }
+    ]
+  },
+  "cleaning_examples": [
+    {
+      "sample_id": "QA-00019",
+      "campo": "knowledge",
+      "tipo_limpeza": "correcao_encoding_ftfy",
+      "antes": "Joseph John “Joe” Heck (born Octobe...",
+      "depois": "Joseph John \"Joe\" Heck (born Octobe..."
+    },
+    {
+      "sample_id": "QA-00099",
+      "campo": "knowledge",
+      "tipo_limpeza": "correcao_encoding_ftfy",
+      "antes": "Children’s National Medical Center ...",
+      "depois": "Children's National Medical Center ..."
+    },
+    {
+      "sample_id": "QA-00211",
+      "campo": "hallucinated_answer",
+      "tipo_limpeza": "correcao_encoding_ftfy",
+      "antes": "The Wanted's third album includes a...",
+      "depois": "The Wanted's third album includes a..."
+    },
+    {
+      "sample_id": "QA-00000",
+      "campo": "knowledge",
+      "tipo_limpeza": "separacao_sentencas_concatenadas",
+      "antes": "...in Philadelphia in the 19th century.First for Women is a woman's magaz...",
+      "depois": "...in Philadelphia in the 19th century. First for Women is a woman's maga..."
+    },
+    {
+      "sample_id": "QA-00001",
+      "campo": "knowledge",
+      "tipo_limpeza": "separacao_sentencas_concatenadas",
+      "antes": "...ls, namely through The Oberoi Group.The Oberoi Group is a hotel compan...",
+      "depois": "...ls, namely through The Oberoi Group. The Oberoi Group is a hotel compa..."
+    },
+    {
+      "sample_id": "QA-00002",
+      "campo": "knowledge",
+      "tipo_limpeza": "separacao_sentencas_concatenadas",
+      "antes": "...ube under the name of Cossbysweater.Milhouse Mussolini van Houten is a...",
+      "depois": "...ube under the name of Cossbysweater. Milhouse Mussolini van Houten is ..."
+    },
+    {
+      "sample_id": "QA-00003",
+      "campo": "question",
+      "tipo_limpeza": "normalizacao_espacos",
+      "antes": "' What nationality was James Henry M...'",
+      "depois": "'What nationality was James Henry Mi...'"
+    },
+    {
+      "sample_id": "QA-00004",
+      "campo": "knowledge",
+      "tipo_limpeza": "normalizacao_espacos",
+      "antes": "' It is a hygroscopic solid that is ...'",
+      "depois": "'It is a hygroscopic solid that is h...'"
+    }
+  ]
+}
