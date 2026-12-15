@@ -1,0 +1,28 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+docs/
+
+# Ambiente Python, uv e Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+
+# Dados brutos pesados (~63 MB) e caches brutos de API
+HaluEval/*.json
+data/interim/halueval_qa_clean_full.parquet
+data/interim/responses_*.jsonl
+data/interim/cache/
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db

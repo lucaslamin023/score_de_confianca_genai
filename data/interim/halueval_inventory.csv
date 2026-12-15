@@ -1,0 +1,5 @@
+arquivo,tamanho_mb,total_registros,colunas,campos_vazios_total,espacos_inicio_fim,espacos_multiplos,mojibake_detectado,sentencas_concatenadas
+qa_data.json,5.88,10000,"knowledge, question, right_answer, hallucinated_answer",0,4046,402,1,7107
+dialogue_data.json,6.66,10000,"knowledge, dialogue_history, right_response, hallucinated_response",0,11480,6033,0,111
+summarization_data.json,44.82,10000,"document, right_summary, hallucinated_summary",0,20022,3334,6,123
+general_data.json,3.15,4507,"ID, user_query, chatgpt_response, hallucination, hallucination_spans",1,13,261,0,0
