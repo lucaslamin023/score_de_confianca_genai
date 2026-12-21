@@ -76,10 +76,10 @@ MODELS_CONFIG: dict[str, ModelConfig] = {
         reasoning_effort=None,
         min_interval_sec=3.0,
         tpm_target=6600,
-        out_tokens_per_item=26,
-        max_admission_tokens=6600,
+        out_tokens_per_item=24,
+        max_admission_tokens=6200,
         max_items_sem=75,
-        max_items_com=45,
+        max_items_com=30,
     ),
 }
 

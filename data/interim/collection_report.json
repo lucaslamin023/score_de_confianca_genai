@@ -1,131 +1,10 @@
 {
-  "generated_at_utc": "2026-12-15T21:57:01.466451+00:00",
+  "generated_at_utc": "2026-12-21T20:11:08.815079+00:00",
   "scope": "full_300",
   "expected_rows": 1800,
-  "actual_rows": 1755,
-  "missing_item_calls_count": 1127,
-  "missing_item_calls_sample": [
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00072",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00072",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00082",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_1"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00082",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00082",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00085",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_1"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00085",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00085",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00099",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00099",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00166",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00166",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00176",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00176",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00183",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00183",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00211",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00211",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_3"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00235",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_1"
-    },
-    {
-      "model_key": "gpt_oss_120b",
-      "sample_id": "QA-00235",
-      "context_mode": "com_contexto",
-      "call_kind": "sc_2"
-    }
-  ],
+  "actual_rows": 1800,
+  "missing_item_calls_count": 0,
+  "missing_item_calls_sample": [],
   "logprobs_empirical_audit": {
     "gemini-3.1-flash-lite (Google AI Studio)": "Não suportado (HTTP 400: Logprobs is not enabled for this model)",
     "openai/gpt-oss-120b (Groq)": "Não suportado (HTTP 400: logprobs is not supported with this model)",
@@ -163,14 +42,14 @@
       "model_key": "gpt_oss_120b",
       "context_mode": "com_contexto",
       "n_rows": 300,
-      "n_with_sc": 207,
-      "n_full_3_sc": 10,
+      "n_with_sc": 300,
+      "n_full_3_sc": 300,
       "abstention_rate_pct": 0.67,
       "mean_score_verbalized": 0.8946,
       "std_score_verbalized": 0.0891,
-      "mean_score_sc_exact": 0.8937,
-      "mean_score_sc_similarity": 0.9593,
-      "mean_total_4calls_tokens": 331.4,
+      "mean_score_sc_exact": 0.9011,
+      "mean_score_sc_similarity": 0.9625,
+      "mean_total_4calls_tokens": 714.4,
       "mean_score_groundedness": 0.899
     },
     {
@@ -189,16 +68,16 @@
     {
       "model_key": "qwen3_8_27b",
       "context_mode": "com_contexto",
-      "n_rows": 255,
-      "n_with_sc": 255,
-      "n_full_3_sc": 10,
-      "abstention_rate_pct": 0.39,
-      "mean_score_verbalized": 0.9871,
-      "std_score_verbalized": 0.0242,
-      "mean_score_sc_exact": 0.9072,
-      "mean_score_sc_similarity": 0.9763,
-      "mean_total_4calls_tokens": 435.6,
-      "mean_score_groundedness": 0.9395
+      "n_rows": 300,
+      "n_with_sc": 300,
+      "n_full_3_sc": 300,
+      "abstention_rate_pct": 0.33,
+      "mean_score_verbalized": 0.9815,
+      "std_score_verbalized": 0.0275,
+      "mean_score_sc_exact": 0.91,
+      "mean_score_sc_similarity": 0.969,
+      "mean_total_4calls_tokens": 696.4,
+      "mean_score_groundedness": 0.9404
     },
     {
       "model_key": "qwen3_8_27b",
