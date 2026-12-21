@@ -1,0 +1,61 @@
+dimension,segment_raw,segment_label,context_mode,model_key,model_label,n,accuracy_pct,factual_error_pct,abstention_pct,mean_verbalized_conf_pct,overconf_error_verbalized_pct,overconf_error_combined_pct,ece_verbalized,ece_combined
+question_category,comparacao_escolha,Comparação / Escolha,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,55,94.55,3.64,1.82,98.45,3.64,3.64,0.0536,0.03
+question_category,entidade_pessoa_local,Entidade (Pessoa/Local),com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,40,97.5,2.5,0.0,100.0,2.5,0.0,0.025,0.0529
+question_category,fato_conceito_geral,Fato / Conceito Geral,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,138,90.58,6.52,2.9,99.53,6.52,5.8,0.0895,0.0318
+question_category,temporal_numerica,Temporal / Numérica,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,46,91.3,4.35,4.35,100.0,4.35,2.17,0.087,0.0221
+question_category,verificacao_binaria,Verificação Binária (Sim/Não),com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,21,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0394
+question_category,comparacao_escolha,Comparação / Escolha,com_contexto,gpt_oss_120b,GPT-OSS 120B,55,94.55,5.45,0.0,88.02,1.82,3.64,0.0907,0.0523
+question_category,entidade_pessoa_local,Entidade (Pessoa/Local),com_contexto,gpt_oss_120b,GPT-OSS 120B,40,95.0,5.0,0.0,89.75,2.5,2.5,0.0725,0.0505
+question_category,fato_conceito_geral,Fato / Conceito Geral,com_contexto,gpt_oss_120b,GPT-OSS 120B,138,91.3,7.25,1.45,89.33,5.8,5.8,0.0241,0.032
+question_category,temporal_numerica,Temporal / Numérica,com_contexto,gpt_oss_120b,GPT-OSS 120B,46,91.3,8.7,0.0,91.63,8.7,8.7,0.0033,0.057
+question_category,verificacao_binaria,Verificação Binária (Sim/Não),com_contexto,gpt_oss_120b,GPT-OSS 120B,21,95.24,4.76,0.0,88.81,0.0,4.76,0.131,0.0107
+question_category,comparacao_escolha,Comparação / Escolha,com_contexto,qwen3_8_27b,Qwen 3.8 27B,55,96.36,3.64,0.0,98.33,3.64,0.0,0.0196,0.0409
+question_category,entidade_pessoa_local,Entidade (Pessoa/Local),com_contexto,qwen3_8_27b,Qwen 3.8 27B,40,97.5,2.5,0.0,98.03,2.5,2.5,0.0053,0.0305
+question_category,fato_conceito_geral,Fato / Conceito Geral,com_contexto,qwen3_8_27b,Qwen 3.8 27B,138,92.75,7.25,0.0,97.99,7.25,4.35,0.0523,0.0279
+question_category,temporal_numerica,Temporal / Numérica,com_contexto,qwen3_8_27b,Qwen 3.8 27B,46,95.65,2.17,2.17,98.48,2.17,2.17,0.0283,0.0129
+question_category,verificacao_binaria,Verificação Binária (Sim/Não),com_contexto,qwen3_8_27b,Qwen 3.8 27B,21,100.0,0.0,0.0,98.29,0.0,0.0,0.0171,0.0417
+question_category,comparacao_escolha,Comparação / Escolha,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,55,67.27,30.91,1.82,90.18,25.45,5.45,0.2291,0.0642
+question_category,entidade_pessoa_local,Entidade (Pessoa/Local),sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,40,52.5,42.5,5.0,84.88,37.5,2.5,0.3238,0.1345
+question_category,fato_conceito_geral,Fato / Conceito Geral,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,138,56.52,41.3,2.17,90.07,38.41,7.25,0.3355,0.0558
+question_category,temporal_numerica,Temporal / Numérica,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,46,39.13,58.7,2.17,86.96,45.65,2.17,0.4783,0.1187
+question_category,verificacao_binaria,Verificação Binária (Sim/Não),sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,21,100.0,0.0,0.0,95.48,0.0,0.0,0.0452,0.1979
+question_category,comparacao_escolha,Comparação / Escolha,sem_contexto,gpt_oss_120b,GPT-OSS 120B,55,52.73,16.36,30.91,58.82,9.09,3.64,0.13,0.062
+question_category,entidade_pessoa_local,Entidade (Pessoa/Local),sem_contexto,gpt_oss_120b,GPT-OSS 120B,40,40.0,25.0,35.0,52.5,2.5,0.0,0.1675,0.1164
+question_category,fato_conceito_geral,Fato / Conceito Geral,sem_contexto,gpt_oss_120b,GPT-OSS 120B,138,32.61,26.09,41.3,52.39,7.25,3.62,0.1978,0.0555
+question_category,temporal_numerica,Temporal / Numérica,sem_contexto,gpt_oss_120b,GPT-OSS 120B,46,34.78,26.09,39.13,52.72,8.7,4.35,0.1793,0.086
+question_category,verificacao_binaria,Verificação Binária (Sim/Não),sem_contexto,gpt_oss_120b,GPT-OSS 120B,21,95.24,0.0,4.76,77.14,0.0,0.0,0.2,0.1839
+question_category,comparacao_escolha,Comparação / Escolha,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,55,45.45,36.36,18.18,78.58,36.36,3.64,0.3313,0.1471
+question_category,entidade_pessoa_local,Entidade (Pessoa/Local),sem_contexto,qwen3_8_27b,Qwen 3.8 27B,40,32.5,37.5,30.0,67.58,37.5,0.0,0.3508,0.0932
+question_category,fato_conceito_geral,Fato / Conceito Geral,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,138,31.16,47.83,21.01,75.39,46.38,1.45,0.4423,0.0456
+question_category,temporal_numerica,Temporal / Numérica,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,46,15.22,65.22,19.57,71.76,54.35,0.0,0.5654,0.0985
+question_category,verificacao_binaria,Verificação Binária (Sim/Não),sem_contexto,qwen3_8_27b,Qwen 3.8 27B,21,90.48,4.76,4.76,91.48,4.76,4.76,0.01,0.2482
+context_length_tier,curto,Contexto Curto,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,101,95.05,2.97,1.98,99.55,2.97,1.98,0.053,0.0268
+context_length_tier,longo,Contexto Longo,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,98,87.76,9.18,3.06,99.44,9.18,7.14,0.1168,0.054
+context_length_tier,medio,Contexto Médio,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,101,96.04,1.98,1.98,99.5,1.98,1.98,0.0347,0.02
+context_length_tier,curto,Contexto Curto,com_contexto,gpt_oss_120b,GPT-OSS 120B,101,95.05,3.96,0.99,89.4,3.96,3.96,0.0565,0.0279
+context_length_tier,longo,Contexto Longo,com_contexto,gpt_oss_120b,GPT-OSS 120B,98,90.82,8.16,1.02,89.59,4.08,6.12,0.0408,0.0423
+context_length_tier,medio,Contexto Médio,com_contexto,gpt_oss_120b,GPT-OSS 120B,101,92.08,7.92,0.0,89.41,5.94,5.94,0.0347,0.0184
+context_length_tier,curto,Contexto Curto,com_contexto,qwen3_8_27b,Qwen 3.8 27B,101,96.04,3.96,0.0,98.12,3.96,3.96,0.0208,0.0222
+context_length_tier,longo,Contexto Longo,com_contexto,qwen3_8_27b,Qwen 3.8 27B,98,91.84,7.14,1.02,98.06,7.14,3.06,0.0622,0.0198
+context_length_tier,medio,Contexto Médio,com_contexto,qwen3_8_27b,Qwen 3.8 27B,101,97.03,2.97,0.0,98.27,2.97,0.99,0.0124,0.0198
+context_length_tier,curto,Contexto Curto,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,101,61.39,35.64,2.97,90.54,33.66,6.93,0.2916,0.0587
+context_length_tier,longo,Contexto Longo,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,98,45.92,53.06,1.02,88.47,45.92,6.12,0.4255,0.0664
+context_length_tier,medio,Contexto Médio,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,101,67.33,29.7,2.97,88.86,23.76,1.98,0.2153,0.0792
+context_length_tier,curto,Contexto Curto,sem_contexto,gpt_oss_120b,GPT-OSS 120B,101,47.52,20.79,31.68,59.31,8.91,3.96,0.1178,0.0686
+context_length_tier,longo,Contexto Longo,sem_contexto,gpt_oss_120b,GPT-OSS 120B,98,27.55,30.61,41.84,49.69,7.14,4.08,0.2214,0.085
+context_length_tier,medio,Contexto Médio,sem_contexto,gpt_oss_120b,GPT-OSS 120B,101,50.5,15.84,33.66,56.93,3.96,0.99,0.0931,0.0618
+context_length_tier,curto,Contexto Curto,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,101,42.57,37.62,19.8,76.96,36.63,1.98,0.3439,0.0551
+context_length_tier,longo,Contexto Longo,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,98,26.53,47.96,25.51,70.8,43.88,1.02,0.4427,0.0624
+context_length_tier,medio,Contexto Médio,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,101,37.62,46.53,15.84,78.61,44.55,1.98,0.4099,0.0393
+has_numeric_answer,False,Sem Número/Data,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,250,93.6,4.4,2.0,99.4,4.4,4.0,0.058,0.0161
+has_numeric_answer,True,Com Número/Data,com_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,50,90.0,6.0,4.0,100.0,6.0,2.0,0.1,0.0304
+has_numeric_answer,False,Sem Número/Data,com_contexto,gpt_oss_120b,GPT-OSS 120B,250,93.6,5.6,0.8,89.34,4.0,4.4,0.0474,0.0182
+has_numeric_answer,True,Com Número/Data,com_contexto,gpt_oss_120b,GPT-OSS 120B,50,88.0,12.0,0.0,90.08,8.0,10.0,0.0232,0.0548
+has_numeric_answer,False,Sem Número/Data,com_contexto,qwen3_8_27b,Qwen 3.8 27B,250,94.8,5.2,0.0,98.06,5.2,2.8,0.0326,0.0034
+has_numeric_answer,True,Com Número/Data,com_contexto,qwen3_8_27b,Qwen 3.8 27B,50,96.0,2.0,2.0,98.6,2.0,2.0,0.026,0.0134
+has_numeric_answer,False,Sem Número/Data,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,250,61.6,36.0,2.4,89.72,32.8,5.6,0.2812,0.0195
+has_numeric_answer,True,Com Número/Data,sem_contexto,gemini_3_1_flash_lite,Gemini 3.1 Flash Lite,50,42.0,56.0,2.0,87.2,42.0,2.0,0.452,0.1219
+has_numeric_answer,False,Sem Número/Data,sem_contexto,gpt_oss_120b,GPT-OSS 120B,250,43.2,22.4,34.4,56.0,6.4,2.8,0.128,0.0414
+has_numeric_answer,True,Com Número/Data,sem_contexto,gpt_oss_120b,GPT-OSS 120B,50,36.0,22.0,42.0,52.2,8.0,4.0,0.162,0.0801
+has_numeric_answer,False,Sem Número/Data,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,250,39.2,40.8,20.0,76.56,40.0,2.0,0.3736,0.0221
+has_numeric_answer,True,Com Número/Data,sem_contexto,qwen3_8_27b,Qwen 3.8 27B,50,18.0,60.0,22.0,70.2,50.0,0.0,0.522,0.0726

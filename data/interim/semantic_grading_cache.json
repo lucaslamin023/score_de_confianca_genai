@@ -1,0 +1,1570 @@
+{
+  "QA-00235||united states": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01959||276 years": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02322||joseph santley": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02490||peter thiel": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02570||1989": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-02682||documentary films": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02709||casablanca fez tangier": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03162||karl shapiro": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03448||franklin d roosevelt": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03687||board games": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03736||february 25 1975": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03927||europe": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04000||love in moonlight": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04118||british empire": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04304||united states": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04381||younts peak": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04384||mazda": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04551||vincent sherman": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04609||chieftancy and religious affairs": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04612||steven spielberg": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-05004||animal voice": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-05181||albany firebirds": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05293||winchester": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-05390||pippi longstocking": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05852||march 27": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-06020||publishing": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-06055||1987": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06245||bernie madoff": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06336||united states": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06559||yuri kasparyan": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06583||macau grand prix": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06605||paul rudd": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06770||shane filan": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06935||brighton hove albion": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07025||eddie albert jane fonda diana rigg": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07197||william cavendish": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07371||public universities": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07438||film director": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07529||american bison": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07734||1894": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07898||david mccullough": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-08511||edmund": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08732||european folklore": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09014||19": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09018||tennis players": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09082||1974 1976": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09159||saint patrick": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09195||ushshaki": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09312||seymour hicks": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09535||dumbfoundead": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09664||31 may 1972": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09893||30 march 1930": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-00183||center for american progress": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00308||danny kaye": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00562||charlie waller": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00656||best young actor": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-00738||egon schiele": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00747||jared hess": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00817||john adams": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00838||brad carson": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00953||2010": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00971||mumbai": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-00983||walt disney productions": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01001||shah rukh khan": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01062||baby bash": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01089||jesse plemons": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01107||china": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-01110||james franco": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01171||wizard": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-01211||grace moore": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01215||santosh sivan": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01239||george harrison": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01399||margaret mitchell": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01452||may 23 1990": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01486||music man": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01667||december 11 1943": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01733||paramount pictures": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01754||10 478": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01766||bobby gillespie": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01899||kelly campbell": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02151||vienna": {
+    "judge_google": 0,
+    "judge_openai": 1
+  },
+  "QA-02220||honshu": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02257||adam savage": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02344||joanne chesimard": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02397||betty buckley": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02484||joachim trier": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02502||gangnam": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02524||aids": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02556||london": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02570||1978": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02624||flanker": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-02682||stanley nelson jr": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02707||casablanca rabat fez": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02709||boomerang": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-03175||wolfgang amadeus mozart": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03215||britney spears": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03225||populist party": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03330||easyjet": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-03341||1531 1537": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03455||christopher keene": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03475||jack kilby": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03529||africa": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03606||kenny mayne": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03736||april 26 1970": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03783||charles m schulz sonoma county airport": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03835||manuel charr": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03927||france": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04000||marathon": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04086||caesars palace": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04118||south africa": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04160||1 555": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04216||blue mountains city council": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04221||goatwhore": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04261||queenstown": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04386||bhumika chawla": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04411||i will always love you": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04421||plant genera": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04476||experiment in terror": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04543||satchel paige": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04609||chieftaincy and religious affairs": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04679||placenta": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04769||bill ted": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04838||indie rock": {
+    "judge_google": 0,
+    "judge_openai": 1
+  },
+  "QA-05004||bass": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05181||buffalo bills": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05293||san francisco": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05409||british": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-05443||groomsmen": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05626||of monsters and men": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05768||1941": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05852||march 27 1964": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-05947||oshawa generals": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06020||publication": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-06224||kanagawa": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06245||jeffrey skilling": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06262||pakistan": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06444||british": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06559||viktor sologub": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06605||calista flockhart": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06655||gene autry": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06874||8mm lebel": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06898||kenneth burke": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06942||kate sanders": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06943||1 500": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07025||eddie albert anthony hopkins ben vereen george rose diana rigg": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07033||abbey lee": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07126||albania": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07147||irvington": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07197||duke of devonshire": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07217||stomata": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07230||mint": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07255||red herrings": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07277||paris": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07349||sopranos": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07529||wetlands": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07560||divya khosla kumar": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07591||aristotelian commentaries": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07718||deridder louisiana": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07734||1889": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07792||dallas cowboys": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07892||march 10 1968": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07949||minnesota": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08122||jackie chan": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08304||paramore": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08496||eric bana": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08511||john chandos": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08697||sandesh shandilya": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08990||le corbusier": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09018||professional tennis players": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09044||1971": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09058||393 miles": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09082||1975 1978": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09195||halveti jerrahi": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09328||pharrell williams": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09363||fc barcelona": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09518||philadelphia": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09535||open mike eagle": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09554||richard noble": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09643||film directors": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09651||james david": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09664||1972": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-09694||serpent mound crater": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-09832||atlanta": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09850||1969": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09893||1926": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00085||marsha warfield": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00838||daniel david boren": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01331||11 october 1967": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01399||e mason": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-01445||sarabande and danse by debussy": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-02087||yes": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-02556||glasgow": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02682||short documentaries": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-02805||joshua": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03475||north dallas chamber high tech committee": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03736||25 february 1975": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03829||ireland": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04160||24498": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04421||flowering plant genera": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-05004||singing": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05390||mio my son": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-05768||5 february 1987": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-05852||good friday": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-06055||13 january 1987": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06874||50 bmg": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06942||amy": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06943||2000": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07025||eddie albert richard burton jane fonda diana rigg trish van devere": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07509||borgwarner inc": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07529||wildlife refuges": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07718||chicago": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-08415||betty white": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08511||thomas": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-09044||11 june 1997": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09058||393": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09308||august 22 2012": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09643||director": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09850||11 march 1964": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09893||1930": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-00166||garry marshall": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00273||continental tire sports car challenge": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00308||artie singer": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00656||best young actress": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-00690||pygmy white tailed deer": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01331||1967": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-01399||mitchell": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01445||bach": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01486||west side story": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01546||mtkvari": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-01836||common": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02589||queens": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02624||flanker e": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02707||casablanca rabat fes": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02973||mickey": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02974||alabama": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03175||johann christian bach": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03305||jets": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03448||roosevelt": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03640||usa": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04086||bellagio": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04118||austria": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04221||down": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04304||usa": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04421||perennial": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04447||enemy within": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04609||chieftaincy and traditional affairs": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04612||altman": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04769||ron howard": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05181||new york jets": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05293||los angeles": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05390||pippi longstocking in south seas": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05894||teacher": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05971||ocean s eleven": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06020||publish": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06224||tokyo": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06336||usa": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-06503||british": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06583||maglev": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06942||megan": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07147||hartsdale": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07230||ginger": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07255||object": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07277||papeete": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07282||world building": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07438||director": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07490||gao": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07578||wild west": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07734||1885": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07740||walter reed": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07861||bacardi": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07892||october 10 1961": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07949||north dakota": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08415||katherine helmond": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08496||steve mcqueen": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08732||celtic": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08990||viollet le duc": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09014||viollet le duc": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09082||1970 72": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09308||june 22 2012": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09312||marie lloyd": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09363||barcelona": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-09380||teenage rampage": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09832||spartanburg": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09850||1964": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09893||1946": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00235||america": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-00656||beset youg actor actress": {
+    "judge_google": 0,
+    "judge_openai": 1
+  },
+  "QA-03687||board game": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-03736||february 25": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04208||ivans milet": {
+    "judge_google": 0,
+    "judge_openai": 1
+  },
+  "QA-06336||america": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-07025||eddie albert richard burton jane fonda diana rigg trish vandeveere": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07529||national bison range complex": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09159||apostle of india": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09380||balroom blitz": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-00085||hal williams": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00166||nancy meyers": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00273||imsa": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00434||fault in our stars": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00656||best actress": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00669||denmark": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00690||mule deer": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00726||man from u n c l e": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00738||mystery": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-00971||london": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01089||tyrese gibson": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01171||red": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01215||ravi k chandran": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01239||guitar god": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01273||new york city": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01331||june 11 1961": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01445||johann sebastian bach": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01469||bob sinclar": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01582||august 30 1988": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01667||april 26 1952": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01733||20th century fox": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01754||12 456": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-01899||catherine mccormack": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02048||goblin": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02280||tim conway": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02344||leonard peltier": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02397||piper laurie": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02502||seoul": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02531||omer asik": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02707||casablanca rabat marrakech": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02709||tlc": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02877||alvin ailey": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-02974||rock and roll hall of fame": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03341||1513 1527": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-03455||istv n kert sz": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04000||women s marathon": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04071||good girl gone bad": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04086||wynn las vegas": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04118||germany": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04216||blue mountains city": {
+    "judge_google": 1,
+    "judge_openai": 1
+  },
+  "QA-04221||pantera": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04303||san jose": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04386||nayanthara": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04411||jolene": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04421||agavaceae": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04447||hitman": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-04476||big sleep": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04590||diving bell and butterfly": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04609||ministry of interior": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-04612||robert altman": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05004||soprano": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05181||st kilda": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05293||new york city": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05448||jill munroe": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05768||1946": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-05852||april 25 1906": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06033||robb akey": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06055||1972": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06583||china gt": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06770||biff byford": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06851||carol and end of world": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06935||eastbourne fc": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-06942||gwen": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07255||macguffin": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07349||west wing": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07438||film directors": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-07509||whirlpool corporation": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07560||amit ravindernath": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07578||prohibition era": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07698||sam bush": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07734||1890": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07735||world music network": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-07892||march 10 1963": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08122||chow yun fat": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08242||democratic party": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08304||black keys": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08415||kathy najimy": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08496||marilyn manson": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08511||edward black prince": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08826||mark millar": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-08852||seymour kaufman": {
+    "judge_google": 1,
+    "judge_openai": 0
+  },
+  "QA-09014||3": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09018||actresses": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09044||june 21 1972": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09058||400": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09082||1970 1973": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09195||hasan husameddin": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09312||george edward stoleman": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09328||dr dre": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09363||real madrid": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09380||desolation boulevard": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09609||call me lucky": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09651||colton dixon": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09664||march 2 1979": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09694||rattlesnake": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09832||new york city": {
+    "judge_google": 0,
+    "judge_openai": 0
+  },
+  "QA-09850||january 1 1964": {
+    "judge_google": 0,
+    "judge_openai": 0
+  }
+}
