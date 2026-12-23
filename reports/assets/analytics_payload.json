@@ -18,19 +18,19 @@
   },
   "risk_scenarios": {
     "baixo_risco_5x": {
-      "label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_review_brl": 6.0,
       "cost_error_brl": 30.0,
       "ratio": 5
     },
     "medio_risco_20x": {
-      "label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_review_brl": 6.0,
       "cost_error_brl": 120.0,
       "ratio": 20
     },
     "alto_risco_50x": {
-      "label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_review_brl": 6.0,
       "cost_error_brl": 300.0,
       "ratio": 50
@@ -1176,7 +1176,7 @@
   "cost_optimization_summary": [
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1203,7 +1203,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1230,7 +1230,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1257,7 +1257,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1284,7 +1284,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1311,7 +1311,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1338,7 +1338,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1365,7 +1365,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1392,7 +1392,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1419,7 +1419,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1446,7 +1446,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1473,7 +1473,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1500,7 +1500,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1527,7 +1527,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1554,7 +1554,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1581,7 +1581,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1608,7 +1608,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1635,7 +1635,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1662,7 +1662,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1689,7 +1689,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1716,7 +1716,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1743,7 +1743,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1770,7 +1770,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1797,7 +1797,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gemini_3_1_flash_lite",
@@ -1824,7 +1824,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -1851,7 +1851,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -1878,7 +1878,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -1905,7 +1905,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -1932,7 +1932,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -1959,7 +1959,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -1986,7 +1986,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2013,7 +2013,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2040,7 +2040,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2067,7 +2067,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2094,7 +2094,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2121,7 +2121,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2148,7 +2148,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2175,7 +2175,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2202,7 +2202,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2229,7 +2229,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2256,7 +2256,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2283,7 +2283,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2310,7 +2310,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2337,7 +2337,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2364,7 +2364,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2391,7 +2391,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2418,7 +2418,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2445,7 +2445,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "gpt_oss_120b",
@@ -2472,7 +2472,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2499,7 +2499,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2526,7 +2526,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2553,7 +2553,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2580,7 +2580,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2607,7 +2607,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2634,7 +2634,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2661,7 +2661,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2688,7 +2688,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2715,7 +2715,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2742,7 +2742,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2769,7 +2769,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2796,7 +2796,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2823,7 +2823,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2850,7 +2850,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2877,7 +2877,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2904,7 +2904,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2931,7 +2931,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2958,7 +2958,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -2985,7 +2985,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -3012,7 +3012,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -3039,7 +3039,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "cost_error_brl": 30.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -3066,7 +3066,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "cost_error_brl": 120.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -3093,7 +3093,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "cost_error_brl": 300.0,
       "cost_review_brl": 6.0,
       "model_key": "qwen3_8_27b",
@@ -3122,7 +3122,7 @@
   "architecture_comparison": [
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3137,7 +3137,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3152,7 +3152,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3167,7 +3167,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3182,7 +3182,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3197,7 +3197,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3212,7 +3212,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3227,7 +3227,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3242,7 +3242,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "com_contexto",
@@ -3257,7 +3257,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3272,7 +3272,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3287,7 +3287,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3302,7 +3302,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3317,7 +3317,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3332,7 +3332,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3347,7 +3347,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3362,7 +3362,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3377,7 +3377,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gemini_3_1_flash_lite",
       "model_label": "Gemini 3.1 Flash Lite",
       "context_mode": "sem_contexto",
@@ -3392,7 +3392,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3407,7 +3407,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3422,7 +3422,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3437,7 +3437,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3452,7 +3452,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3467,7 +3467,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3482,7 +3482,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3497,7 +3497,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3512,7 +3512,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "com_contexto",
@@ -3527,7 +3527,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3542,7 +3542,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3557,7 +3557,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3572,7 +3572,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3587,7 +3587,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3602,7 +3602,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3617,7 +3617,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3632,7 +3632,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3647,7 +3647,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "gpt_oss_120b",
       "model_label": "GPT-OSS 120B",
       "context_mode": "sem_contexto",
@@ -3662,7 +3662,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3677,7 +3677,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3692,7 +3692,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3707,7 +3707,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3722,7 +3722,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3737,7 +3737,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3752,7 +3752,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3767,7 +3767,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3782,7 +3782,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "com_contexto",
@@ -3797,7 +3797,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3812,7 +3812,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3827,7 +3827,7 @@
     },
     {
       "scenario_key": "baixo_risco_5x",
-      "scenario_label": "Baixo Risco (5:1 — Helpdesk Interno)",
+      "scenario_label": "Baixo Risco (5:1 - Helpdesk Interno)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3842,7 +3842,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3857,7 +3857,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3872,7 +3872,7 @@
     },
     {
       "scenario_key": "medio_risco_20x",
-      "scenario_label": "Médio Risco (20:1 — Suporte ao Cliente)",
+      "scenario_label": "Médio Risco (20:1 - Suporte ao Cliente)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3887,7 +3887,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3902,7 +3902,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",
@@ -3917,7 +3917,7 @@
     },
     {
       "scenario_key": "alto_risco_50x",
-      "scenario_label": "Alto Risco (50:1 — Financeiro / Regulado)",
+      "scenario_label": "Alto Risco (50:1 - Financeiro / Regulado)",
       "model_key": "qwen3_8_27b",
       "model_label": "Qwen 3.8 27B",
       "context_mode": "sem_contexto",

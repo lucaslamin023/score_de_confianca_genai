@@ -1185,7 +1185,7 @@ L 402.880595 84.96
 " style="fill: none; stroke: #cccccc; stroke-width: 1.25; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_11">
-    <!-- Poder de Discriminação (AUROC — maior é melhor) -->
+    <!-- Poder de Discriminação (AUROC - maior é melhor) -->
     <g style="fill: #262626" transform="translate(74.004753 78.96) scale(0.1224 -0.1224)">
      <defs>
       <path id="Arial-BoldMT-33" d="M 466 0 
@@ -2476,7 +2476,7 @@ L 828.989686 84.96
 " style="fill: none; stroke: #cccccc; stroke-width: 1.25; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_25">
-    <!-- Erro Esperado de Calibração (ECE — menor é melhor) -->
+    <!-- Erro Esperado de Calibração (ECE - menor é melhor) -->
     <g style="fill: #262626" transform="translate(493.647681 78.96) scale(0.1224 -0.1224)">
      <defs>
       <path id="Arial-BoldMT-28" d="M 466 0 
@@ -2600,7 +2600,7 @@ z
    </g>
   </g>
   <g id="text_26">
-   <!-- Qualidade dos Sinais de Confiança (Modo Sem Contexto — n = 300 por modelo) -->
+   <!-- Qualidade dos Sinais de Confiança (Modo Sem Contexto - n = 300 por modelo) -->
    <g style="fill: #262626" transform="translate(169.458436 17.028369) scale(0.135 -0.135)">
     <defs>
      <path id="Arial-BoldMT-34" d="M 4153 581 

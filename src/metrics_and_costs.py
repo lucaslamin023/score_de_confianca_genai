@@ -60,19 +60,19 @@ CATEGORY_LABELS: dict[str, str] = {
 
 RISK_SCENARIOS: dict[str, dict[str, Any]] = {
     "baixo_risco_5x": {
-        "label": "Baixo Risco (5:1 — Helpdesk Interno)",
+        "label": "Baixo Risco (5:1 - Helpdesk Interno)",
         "cost_review_brl": 6.00,
         "cost_error_brl": 30.00,
         "ratio": 5,
     },
     "medio_risco_20x": {
-        "label": "Médio Risco (20:1 — Suporte ao Cliente)",
+        "label": "Médio Risco (20:1 - Suporte ao Cliente)",
         "cost_review_brl": 6.00,
         "cost_error_brl": 120.00,
         "ratio": 20,
     },
     "alto_risco_50x": {
-        "label": "Alto Risco (50:1 — Financeiro / Regulado)",
+        "label": "Alto Risco (50:1 - Financeiro / Regulado)",
         "cost_review_brl": 6.00,
         "cost_error_brl": 300.00,
         "ratio": 50,
@@ -841,7 +841,7 @@ def generate_figures(
     fig.suptitle("Desempenho Base dos Modelos: Impacto do RAG na Redução de Alucinações e Abstenções", fontweight="bold", fontsize=13.5, y=1.08)
     _save(fig, "fig1_desempenho_base_modelos")
 
-    # FIG 2: Curvas de Calibração (Sem Contexto — onde a calibragem é crítica)
+    # FIG 2: Curvas de Calibração (Sem Contexto - onde a calibragem é crítica)
     fig, axes = plt.subplots(1, 3, figsize=(15, 4.9), sharex=True, sharey=True)
     score_styles = [
         ("score_verbalized", "Confiança Verbalizada", "#EF4444", "--", "o"),
@@ -892,7 +892,7 @@ def generate_figures(
         palette=["#EF4444", "#F59E0B", "#2563EB"],
         ax=axes[0],
     )
-    axes[0].set_title("Poder de Discriminação (AUROC — maior é melhor)", fontweight="bold")
+    axes[0].set_title("Poder de Discriminação (AUROC - maior é melhor)", fontweight="bold")
     axes[0].set_ylim(0.45, 1.0)
     axes[0].axhline(0.5, color="#94A3B8", linestyle=":", linewidth=1.2)
     axes[0].set_xlabel("")
@@ -910,12 +910,12 @@ def generate_figures(
         palette=["#EF4444", "#F59E0B", "#2563EB"],
         ax=axes[1],
     )
-    axes[1].set_title("Erro Esperado de Calibração (ECE — menor é melhor)", fontweight="bold")
+    axes[1].set_title("Erro Esperado de Calibração (ECE - menor é melhor)", fontweight="bold")
     axes[1].set_xlabel("")
     axes[1].set_ylabel("ECE (Erro Absoluto Médio Ponderado)")
     axes[1].get_legend().remove()
     fig.legend(h3, l3, loc="upper center", bbox_to_anchor=(0.5, 1.01), ncol=3, frameon=True)
-    fig.suptitle("Qualidade dos Sinais de Confiança (Modo Sem Contexto — n = 300 por modelo)", fontweight="bold", fontsize=13.5, y=1.08)
+    fig.suptitle("Qualidade dos Sinais de Confiança (Modo Sem Contexto - n = 300 por modelo)", fontweight="bold", fontsize=13.5, y=1.08)
     _save(fig, "fig3_auroc_ece_comparativo")
 
     # FIG 4: Curvas Cobertura × Acurácia das Respostas Automáticas
@@ -958,7 +958,7 @@ def generate_figures(
             min_idx = int(np.argmin(costs_k))
             ax.plot(taus, costs_k, color=model_colors[mk], linewidth=2.2, label=f"{MODEL_SHORT_LABELS[mk]} (Ótimo τ*={taus[min_idx]:.2f}: R$ {costs_k[min_idx]:.0f} mil)")
             ax.scatter([taus[min_idx]], [costs_k[min_idx]], color=model_colors[mk], s=70, zorder=5, edgecolor="white", linewidth=1.5)
-        ax.set_title(f"{MODE_LABELS[mode]} — Cenário Médio Risco (20:1)", fontweight="bold", fontsize=11.5)
+        ax.set_title(f"{MODE_LABELS[mode]} - Cenário Médio Risco (20:1)", fontweight="bold", fontsize=11.5)
         ax.set_xlabel("Limiar de Confiança (τ) para Envio Automático")
         ax.set_ylabel("Custo Operacional Total Mensal (R$ mil / 100k tickets)")
         ax.legend(loc="upper right", fontsize=8.4, frameon=True)
@@ -982,7 +982,7 @@ def generate_figures(
         cbar_kws={"label": "% de Erros Superconfiantes (Nota ≥ 80%)"},
         ax=ax,
     )
-    ax.set_title("Onde a Confiança Verbalizada Mais Falha? (% de Erros com Confiança ≥ 80% — Sem Contexto)", fontweight="bold", fontsize=12)
+    ax.set_title("Onde a Confiança Verbalizada Mais Falha? (% de Erros com Confiança ≥ 80% - Sem Contexto)", fontweight="bold", fontsize=12)
     ax.set_xlabel("Modelo Avaliado")
     ax.set_ylabel("Categoria da Pergunta")
     _save(fig, "fig6_falhas_por_segmento")

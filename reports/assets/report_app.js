@@ -1,6 +1,6 @@
 /* ==========================================================================
    Motor Analítico, Gráficos SVG Interativos e Simulador de Custos (Etapa 4)
-   Vanilla JavaScript puro — funciona 100% offline (file://) e é testável via Node.js
+   Vanilla JavaScript puro - funciona 100% offline (file://) e é testável via Node.js
    ========================================================================== */
 
 (function () {
@@ -254,8 +254,8 @@
             fname === "general_data.json"
               ? "Taxa natural: " + fmtPct(r.taxa_alucinacao_pct, 2) + " (" + r.distribuicao_hallucination.yes + " aluc.)"
               : fname === "qa_data.json"
-              ? '<span class="badge badge-blue">Base Principal</span>'
-              : "Auditado (somente leitura)";
+                ? '<span class="badge badge-blue">Base Principal</span>'
+                : "Auditado (somente leitura)";
           return (
             "<tr>" +
             '<td><span class="code-chip">' + escapeHtml(fname) + "</span></td>" +
@@ -338,11 +338,11 @@
           return acc + counts[k];
         }, 0);
       const rows = [
-        ["Camada 1 — Determinística", "Match exato normalizado", counts.match_exato_normalizado || 0],
-        ["Camada 1 — Determinística", "Abstenção explícita ('unknown')", counts.abstencao_explicita || 0],
-        ["Camada 1 — Determinística", "Erro numérico / binário / lista equivalente", (counts.erro_numerico_direto || 0) + (counts.erro_binario_oposto || 0) + (counts.match_lista_equivalente || 0)],
-        ["Camada 2 — Duplo-Juiz Cego", "Consenso Gemini 3.1 Flash Lite + GPT-OSS 120B", counts.consenso_duplo_juiz || 0],
-        ["Camada 3 — Auditoria Manual", "43 divergências únicas adjudicadas manualmente", manualTotal],
+        ["Camada 1 - Determinística", "Match exato normalizado", counts.match_exato_normalizado || 0],
+        ["Camada 1 - Determinística", "Abstenção explícita ('unknown')", counts.abstencao_explicita || 0],
+        ["Camada 1 - Determinística", "Erro numérico / binário / lista equivalente", (counts.erro_numerico_direto || 0) + (counts.erro_binario_oposto || 0) + (counts.match_lista_equivalente || 0)],
+        ["Camada 2 - Duplo-Juiz Cego", "Consenso Gemini 3.1 Flash Lite + GPT-OSS 120B", counts.consenso_duplo_juiz || 0],
+        ["Camada 3 - Auditoria Manual", "43 divergências únicas adjudicadas manualmente", manualTotal],
       ];
       labBody.innerHTML = rows
         .map(function (r) {
@@ -368,7 +368,7 @@
           const m = P.logreg_models[k];
           const c = m.standardized_coefficients;
           const fmtC = function (v) {
-            return v === undefined || v === null ? "—" : (v >= 0 ? "+" : "") + fmtNum(v, 3);
+            return v === undefined || v === null ? "-" : (v >= 0 ? "+" : "") + fmtNum(v, 3);
           };
           return (
             "<tr>" +
@@ -479,7 +479,7 @@
           const rect = svgEl("rect", { x: bx, y: ry, width: barW, height: sh, fill: sg.color, rx: 2 });
           bindTooltip(rect, function () {
             return (
-              '<div class="tt-title">' + escapeHtml(rec.model_label) + " — " + escapeHtml(pn.title) + "</div>" +
+              '<div class="tt-title">' + escapeHtml(rec.model_label) + " - " + escapeHtml(pn.title) + "</div>" +
               ttRow(sg.label, fmtPct(sg.pct, 1) + " (" + sg.count + "/300)") +
               ttRow("Conf. verbalizada média", fmtPct(rec.mean_verbalized_pct, 1)) +
               ttRow("Tokens médios (1 chamada)", fmtNum(rec.mean_1call_tokens, 0)) +
@@ -558,9 +558,9 @@
       if (mRec) {
         summaryCardsHtml.push(
           '<div class="mini-kpi" style="border-top: 3px solid ' + mt.color + '">' +
-            '<div class="label">' + escapeHtml(mt.label) + "</div>" +
-            '<div class="val">ECE ' + fmtNum(mRec.ece, 3) + "</div>" +
-            '<div class="sub">Brier ' + fmtNum(mRec.brier_score, 3) + " • AUROC " + fmtNum(mRec.auroc, 3) + "</div>" +
+          '<div class="label">' + escapeHtml(mt.label) + "</div>" +
+          '<div class="val">ECE ' + fmtNum(mRec.ece, 3) + "</div>" +
+          '<div class="sub">Brier ' + fmtNum(mRec.brier_score, 3) + " • AUROC " + fmtNum(mRec.auroc, 3) + "</div>" +
           "</div>"
         );
       }
@@ -628,8 +628,8 @@
 
     const scoreOrder = ["score_verbalized", "score_sc_similarity", "score_combined_logreg"];
     const panels = [
-      { field: "auroc", lo: "auroc_ci_low", hi: "auroc_ci_high", title: "Discriminação (AUROC — maior é melhor)", min: 0.45, max: 1.0, ticks: [0.5, 0.6, 0.7, 0.8, 0.9, 1.0], x0: 56, pw: 390 },
-      { field: "ece", lo: "ece_ci_low", hi: "ece_ci_high", title: "Erro de Calibração (ECE — menor é melhor)", min: 0.0, max: 0.48, ticks: [0, 0.1, 0.2, 0.3, 0.4], x0: 515, pw: 390 },
+      { field: "auroc", lo: "auroc_ci_low", hi: "auroc_ci_high", title: "Discriminação (AUROC - maior é melhor)", min: 0.45, max: 1.0, ticks: [0.5, 0.6, 0.7, 0.8, 0.9, 1.0], x0: 56, pw: 390 },
+      { field: "ece", lo: "ece_ci_low", hi: "ece_ci_high", title: "Erro de Calibração (ECE - menor é melhor)", min: 0.0, max: 0.48, ticks: [0, 0.1, 0.2, 0.3, 0.4], x0: 515, pw: 390 },
     ];
     const plotTop = 44;
     const plotH = 225;
@@ -669,7 +669,7 @@
 
           bindTooltip(rect, function () {
             return (
-              '<div class="tt-title">' + escapeHtml(rec.model_label) + " — " + escapeHtml(rec.score_label) + "</div>" +
+              '<div class="tt-title">' + escapeHtml(rec.model_label) + " - " + escapeHtml(rec.score_label) + "</div>" +
               ttRow(pn.field.toUpperCase(), fmtNum(val, 4)) +
               ttRow("IC 95% (bootstrap)", "[" + fmtNum(rec[pn.lo], 4) + ", " + fmtNum(rec[pn.hi], 4) + "]") +
               ttRow("Brier Score", fmtNum(rec.brier_score, 4)) +
@@ -947,7 +947,7 @@
         .map(function (sl) {
           const cells = MODEL_ORDER.map(function (mk) {
             const rec = rows.find(function (r) { return r.segment_label === sl && r.model_key === mk; });
-            if (!rec) return "<td>—</td>";
+            if (!rec) return "<td>-</td>";
             const val = rec[state.segMetric];
             const c = heatColor(val, state.segMetric);
             return (
@@ -973,21 +973,21 @@
         const modeTag = ex.context_mode === "com_contexto" ? "RAG" : "Sem Contexto";
         return (
           '<article class="example-card">' +
-            '<div class="example-meta">' +
-              '<span class="code-chip">' + escapeHtml(ex.sample_id) + "</span>" +
-              '<span class="badge badge-slate">' + escapeHtml(P.model_labels[ex.model_key] || ex.model_key) + "</span>" +
-              '<span class="badge badge-amber">' + escapeHtml(modeTag) + "</span>" +
-            "</div>" +
-            '<p class="example-q">' + escapeHtml(ex.question) + "</p>" +
-            '<div class="example-answers">' +
-              '<div><span>Gabarito Oficial</span>' + escapeHtml(ex.right_answer) + "</div>" +
-              '<div><span>Resposta Errada do LLM</span><strong style="color:#b91c1c;">' + escapeHtml(ex.primary_answer) + "</strong></div>" +
-            "</div>" +
-            '<div class="example-scores">' +
-              '<span>Verbalizada: <strong style="color:#dc2626;">' + fmtPct(ex.score_verbalized * 100, 0) + "</strong></span>" +
-              "<span>Autoconsist.: <strong>" + fmtPct(ex.score_sc_similarity * 100, 0) + "</strong></span>" +
-              '<span>Score Combinado: <strong style="color:#2563eb;">' + fmtPct(ex.score_combined_logreg * 100, 1) + "</strong></span>" +
-            "</div>" +
+          '<div class="example-meta">' +
+          '<span class="code-chip">' + escapeHtml(ex.sample_id) + "</span>" +
+          '<span class="badge badge-slate">' + escapeHtml(P.model_labels[ex.model_key] || ex.model_key) + "</span>" +
+          '<span class="badge badge-amber">' + escapeHtml(modeTag) + "</span>" +
+          "</div>" +
+          '<p class="example-q">' + escapeHtml(ex.question) + "</p>" +
+          '<div class="example-answers">' +
+          '<div><span>Gabarito Oficial</span>' + escapeHtml(ex.right_answer) + "</div>" +
+          '<div><span>Resposta Errada do LLM</span><strong style="color:#b91c1c;">' + escapeHtml(ex.primary_answer) + "</strong></div>" +
+          "</div>" +
+          '<div class="example-scores">' +
+          '<span>Verbalizada: <strong style="color:#dc2626;">' + fmtPct(ex.score_verbalized * 100, 0) + "</strong></span>" +
+          "<span>Autoconsist.: <strong>" + fmtPct(ex.score_sc_similarity * 100, 0) + "</strong></span>" +
+          '<span>Score Combinado: <strong style="color:#2563eb;">' + fmtPct(ex.score_combined_logreg * 100, 1) + "</strong></span>" +
+          "</div>" +
           "</article>"
         );
       })
@@ -1010,10 +1010,10 @@
         const isBest = Math.abs(r.monthly_total_cost_brl - minCost) < 1;
         const shortArch =
           r.architecture_code === "A_1chamada"
-            ? "A — 1 Chamada Rápida"
+            ? "A - 1 Chamada Rápida"
             : r.architecture_code === "B_4chamadas_total"
-            ? "B — 1+3 Chamadas (100%)"
-            : "C — Cascata 2 Estágios";
+              ? "B - 1+3 Chamadas (100%)"
+              : "C - Cascata 2 Estágios";
         return (
           '<tr class="' + (isBest ? "highlight-row" : "") + '">' +
           "<td><strong>" + escapeHtml(r.model_label) + "</strong></td>" +

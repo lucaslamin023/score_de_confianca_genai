@@ -1,4 +1,4 @@
-# Dicionário de Dados e Relatório de Preparação — Etapa 1
+# Dicionário de Dados e Relatório de Preparação - Etapa 1
 
 ## 1. Fonte de Dados e Justificativa Metodológica
 Os dados de entrada provêm do benchmark público **HaluEval** (Li et al., *EMNLP 2023*, licença MIT), composto por **34.507 registros** distribuídos em quatro arquivos (`qa_data.json`, `dialogue_data.json`, `summarization_data.json` e `general_data.json`).

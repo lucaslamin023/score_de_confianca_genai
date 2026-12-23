@@ -28,7 +28,7 @@ def canonicalize_for_match(text: str) -> str:
         return ""
     s = text.strip().lower()
     s = re.sub(r"^(born in|born on|in the year|located in|headquartered in)\s+", "", s)
-    s = s.replace("–", "-").replace("—", "-")
+    s = s.replace("–", "-").replace("-", "-")
     s = re.sub(r"\b(\d{4})\s*(?:until|to|-)\s*(\d{4})\b", r"\1 \2", s)
     return normalize_answer(s)
 

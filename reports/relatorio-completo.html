@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quando Confiar na IA? — Relatório Analítico Completo</title>
-  <meta name="description" content="Estudo de caso de análise de dados (Google Data Analytics Capstone): pontuações de confiança, calibração e roteamento financeiro para revisão humana em aplicativos GenAI." />
+  <title>Quando Confiar na IA? - Relatório Analítico Completo</title>
+  <meta name="description"
+    content="Estudo de caso de análise de dados (Google Data Analytics Capstone): pontuações de confiança, calibração e roteamento financeiro para revisão humana em aplicativos GenAI." />
   <link rel="stylesheet" href="assets/report.css" />
 </head>
+
 <body>
   <div class="app-shell">
     <!-- Barra Lateral Fixa -->
@@ -47,18 +50,13 @@
       <div class="container">
         <!-- HERO EXECUTIVO -->
         <header id="hero" class="hero">
-          <div class="hero-badges">
-            <span class="badge badge-dark">Google Data Analytics Capstone</span>
-            <span class="badge badge-dark">Cliente Simulado: NexaDesk (100k chamados/mês)</span>
-            <span class="badge badge-dark">Benchmark: HaluEval (EMNLP 2023)</span>
-            <span class="badge badge-dark">Custo API Experimental: US$ 0,00</span>
-          </div>
           <h1>Quando Confiar na IA? Pontuações de Confiança e Roteamento para Revisão Humana</h1>
           <p class="hero-lead">
             Em IA generativa, respostas fluentes e assertivas podem estar completamente erradas. Este estudo avalia
-            <strong>7.200 inferências</strong> em três modelos distintos (<em>Google Gemini 3.1 Flash Lite</em>,
-            <em>Alibaba Qwen 3.8 27B</em> e <em>OpenAI GPT-OSS 120B</em>) comparando cenários <strong>com e sem RAG</strong>,
-            calibrando sinais de confiança sem vazamento de dados e convertendo-os em uma <strong>decisão financeira ótima</strong>.
+            <strong>7.200 inferências</strong> em três modelos distintos, comparando cenários <strong>com e sem
+              RAG</strong>,
+            calibrando sinais de confiança sem vazamento de dados e convertendo-os em uma <strong>decisão financeira
+              ótima</strong>.
           </p>
 
           <div class="hero-kpis">
@@ -85,97 +83,35 @@
           </div>
         </header>
 
-        <!-- ================================================================
-             FASE 1: PERGUNTAR (ASK)
-             ================================================================ -->
         <section id="fase-ask" class="report-section">
           <div class="section-header">
-            <span class="phase-kicker">Fase 1 • Ask</span>
-            <h2>Perguntar: Problema de Negócio, Stakeholders e Hipóteses</h2>
+            <h2>Problema de Negócio, Stakeholders e Hipóteses</h2>
             <p>
-              Modelos de classificação clássicos entregam uma probabilidade nativa por classe. LLMs geram texto livre sem um
-              número confiável equivalente — criando um risco financeiro real caso alucinações cheguem diretamente ao cliente.
+              Modelos de classificação clássicos entregam uma probabilidade nativa por classe. LLMs geram texto livre
+              sem um
+              número confiável equivalente - criando um risco financeiro real caso alucinações cheguem diretamente ao
+              cliente.
             </p>
           </div>
 
           <div class="callout">
-            <strong>Declaração da Tarefa de Negócio (Business Task):</strong> Para a operação fictícia da <strong>NexaDesk</strong>
-            (100.000 chamados/mês), construir, validar estatisticamente e calibrar uma pontuação de confiança que permita
+            <strong>Declaração da Tarefa de Negócio (Business Task):</strong> Para a operação fictícia da
+            <strong>NexaDesk</strong>
+            (100.000 chamados/mês), construir, validar estatisticamente e calibrar uma pontuação de confiança que
+            permita
             <strong>automatizar o máximo possível de respostas</strong> mantendo a taxa de erro sob controle e
             <strong>minimizando o custo operacional total</strong> (erros automáticos + revisão humana + custo de API).
           </div>
-
-          <div class="grid-3" style="margin-bottom: 20px;">
-            <div class="card">
-              <span class="badge badge-blue" style="margin-bottom: 8px;">Stakeholder 1</span>
-              <h3 class="card-title">VP de Operações e CX</h3>
-              <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">
-                Prioriza redução de custo frente ao atendimento 100% humano (R$ 600 mil/mês) sem deteriorar satisfação ou imagem da marca por erros graves.
-              </p>
-            </div>
-            <div class="card">
-              <span class="badge badge-amber" style="margin-bottom: 8px;">Stakeholder 2</span>
-              <h3 class="card-title">Product Manager de IA</h3>
-              <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">
-                Define a escolha do modelo, a necessidade de RAG, o orçamento de tokens por interação e a meta de SLA (≤ 5% de erro ao cliente).
-              </p>
-            </div>
-            <div class="card">
-              <span class="badge badge-green" style="margin-bottom: 8px;">Stakeholder 3</span>
-              <h3 class="card-title">Liderança de Atendimento (N1/N2)</h3>
-              <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">
-                Precisa prever a proporção da fila humana de revisão e saber quais categorias de perguntas exigem triagem prioritária.
-              </p>
-            </div>
-          </div>
-
-          <h3 class="subsection-title">Hipóteses Testadas e Vereditos Empíricos</h3>
-          <div class="grid-4">
-            <div class="hypothesis-card confirmed">
-              <div class="hypothesis-head">
-                <span class="hypothesis-code">Hipótese H1</span>
-                <span class="badge badge-green">Confirmada</span>
-              </div>
-              <p>Confiança verbalizada (0–100) tem discriminação e calibração inferiores à autoconsistência (N=3).</p>
-              <div class="hypothesis-stat">AUROC +0,0585 • Brier -0,0759 (p &lt; 0,0001)</div>
-            </div>
-            <div class="hypothesis-card confirmed">
-              <div class="hypothesis-head">
-                <span class="hypothesis-code">Hipótese H2</span>
-                <span class="badge badge-green">Confirmada</span>
-              </div>
-              <p>Combinar sinais via Regressão Logística (Out-of-Fold) supera qualquer sinal isolado.</p>
-              <div class="hypothesis-stat">AUROC +0,0525 • Brier -0,0278 (p &lt; 0,0001)</div>
-            </div>
-            <div class="hypothesis-card confirmed">
-              <div class="hypothesis-head">
-                <span class="hypothesis-code">Hipótese H3</span>
-                <span class="badge badge-green">Confirmada</span>
-              </div>
-              <p>A calibração degrada severamente sem contexto RAG e em perguntas temporais ou numéricas.</p>
-              <div class="hypothesis-stat">ECE verbalizado: 0,281 (sem) vs. 0,046 (RAG)</div>
-            </div>
-            <div class="hypothesis-card confirmed">
-              <div class="hypothesis-head">
-                <span class="hypothesis-code">Hipótese H4</span>
-                <span class="badge badge-green">Confirmada</span>
-              </div>
-              <p>Um modelo menor com roteamento calibrado custa menos que um modelo maior sem filtro.</p>
-              <div class="hypothesis-stat">R$ 292,5 mil (Qwen+RAG) vs. R$ 804,1 mil (120B sem filtro)</div>
-            </div>
-          </div>
         </section>
 
-        <!-- ================================================================
-             FASE 2: PREPARAR (PREPARE)
-             ================================================================ -->
         <section id="fase-prepare" class="report-section">
           <div class="section-header">
-            <span class="phase-kicker">Fase 2 • Prepare</span>
-            <h2>Preparar: Fontes de Dados, Avaliação ROCCC e Coleta Multimodelo</h2>
+            <h2>Fontes de Dados, Avaliação ROCCC e Coleta Multimodelo</h2>
             <p>
-              Partimos do benchmark público <strong>HaluEval</strong> (34.507 registros auditados em modo somente leitura) e
-              construímos uma amostra estratificada de <strong>300 perguntas factuais</strong> avaliadas de forma pareada via APIs reais.
+              Partimos do benchmark público <strong>HaluEval</strong> (34.507 registros auditados em modo somente
+              leitura) e
+              construímos uma amostra estratificada de <strong>300 perguntas factuais</strong> avaliadas de forma
+              pareada via APIs reais.
             </p>
           </div>
 
@@ -217,7 +153,8 @@
             <div class="card">
               <h3 class="card-title">Amostragem Estratificada (População vs. Amostra N = 300)</h3>
               <p style="font-size:0.82rem; color:var(--text-secondary); margin-top:0;">
-                Alocação proporcional pelo método de Hamilton em <strong>15 estratos</strong> (5 categorias × 3 faixas de extensão do contexto),
+                Alocação proporcional pelo método de Hamilton em <strong>15 estratos</strong> (5 categorias × 3 faixas
+                de extensão do contexto),
                 com <span class="code-chip">seed=42</span> e subamostra piloto balanceada de 10 perguntas.
               </p>
               <div class="table-wrap">
@@ -236,27 +173,16 @@
               </div>
             </div>
           </div>
-
-          <div class="callout warn">
-            <strong>Descoberta Empírica sobre <code>logprobs</code> nas APIs:</strong> Antes da coleta completa, testamos o parâmetro
-            <code>logprobs</code> / <code>response_logprobs</code> nos três endpoints gratuitos (<em>Google AI Studio: gemini-3.1-flash-lite</em>;
-            <em>Groq: openai/gpt-oss-120b e qwen/qwen3.8-27b</em>). <strong>Todos retornaram HTTP 400</strong> informando que <code>logprobs</code>
-            não está habilitado para esses modelos. Por isso, o pipeline adota sinais portáteis e agnósticos a fornecedor:
-            <strong>confiança verbalizada (0–100)</strong>, <strong>autoconsistência exata/majoritária/semântica (N=3)</strong>,
-            <strong>groundedness contra o contexto (RAG)</strong> e <strong>regressão logística calibrada</strong>.
-          </div>
         </section>
 
-        <!-- ================================================================
-             FASE 3: PROCESSAR (PROCESS)
-             ================================================================ -->
         <section id="fase-process" class="report-section">
           <div class="section-header">
-            <span class="phase-kicker">Fase 3 • Process</span>
-            <h2>Processar: Limpeza Textual e Rotulagem Auditada em 3 Camadas</h2>
+            <h2>Limpeza Textual e Rotulagem Auditada em 3 Camadas</h2>
             <p>
-              Todo o processamento foi implementado em Python (<code>pandas</code>, <code>ftfy</code>, <code>rapidfuzz</code>, <code>scikit-learn</code>)
-              com preservação integral dos dados brutos, cache incremental JSONL e rastreabilidade por <code>sample_id</code>.
+              Todo o processamento foi implementado em Python (<code>pandas</code>, <code>ftfy</code>,
+              <code>rapidfuzz</code>, <code>scikit-learn</code>)
+              com preservação integral dos dados brutos, cache incremental JSONL e rastreabilidade por
+              <code>sample_id</code>.
             </p>
           </div>
 
@@ -304,10 +230,14 @@
           <div class="card">
             <h3 class="card-title">Protocolo de Rotulagem em 3 Camadas (Mitigação de Viés do LLM-as-Judge)</h3>
             <p style="font-size:0.86rem; color:var(--text-secondary); margin-top:0;">
-              Respostas corretas podem variar de forma (ex.: <em>"Peter Thiel"</em> vs. <em>"Peter Andreas Thiel"</em>), enquanto respostas
-              erradas podem ter alta sobreposição lexical (ex.: <em>"Wolfgang Amadeus Mozart"</em> vs. <em>"Leopold Mozart"</em>).
-              Os <strong>392 pares semânticos não triviais</strong> foram julgados às cegas por dois modelos de famílias distintas, atingindo
-              <strong>89,03% de concordância (Kappa de Cohen = 0,7223)</strong>; todas as <strong>43 divergências únicas</strong> foram
+              Respostas corretas podem variar de forma (ex.: <em>"Peter Thiel"</em> vs. <em>"Peter Andreas Thiel"</em>),
+              enquanto respostas
+              erradas podem ter alta sobreposição lexical (ex.: <em>"Wolfgang Amadeus Mozart"</em> vs. <em>"Leopold
+                Mozart"</em>).
+              Os <strong>392 pares semânticos não triviais</strong> foram julgados às cegas por dois modelos de famílias
+              distintas, atingindo
+              <strong>89,03% de concordância (Kappa de Cohen = 0,7223)</strong>; todas as <strong>43 divergências
+                únicas</strong> foram
               adjudicadas manualmente (zero desempates heurísticos cegos).
             </p>
             <div class="table-wrap">
@@ -326,13 +256,9 @@
           </div>
         </section>
 
-        <!-- ================================================================
-             FASE 4: ANALISAR (ANALYZE)
-             ================================================================ -->
         <section id="fase-analyze" class="report-section">
           <div class="section-header">
-            <span class="phase-kicker">Fase 4 • Analyze</span>
-            <h2>Analisar: Desempenho Base, Calibração, Segmentos e Fronteira SLA</h2>
+            <h2>Desempenho Base, Calibração, Segmentos e Fronteira SLA</h2>
             <p>
               Explore os gráficos interativos abaixo (passe o mouse sobre barras, pontos e curvas para detalhes exatos)
               e compare o impacto do contexto RAG e dos métodos de confiança em cada modelo.
@@ -343,17 +269,24 @@
           <div class="chart-card">
             <h3>4.1 Desempenho Base: Acerto Factual vs. Abstenção Segura vs. Alucinação</h3>
             <p class="chart-caption">
-              Comparação pareada nas mesmas 300 perguntas. Observe o perfil distinto de cautela sem contexto: o <em>GPT-OSS 120B</em>
-              abstém-se em 35,7% das perguntas (reduzindo erros para 22,3%), enquanto o <em>Gemini 3.1 Flash Lite</em> responde quase tudo (58,3% de acerto, mas 39,3% de erro).
-              Com RAG, os três modelos ultrapassam 92,7% de acurácia — com destaque para o <strong>Qwen 3.8 27B (95,0%)</strong>.
+              Comparação pareada nas mesmas 300 perguntas. Observe o perfil distinto de cautela sem contexto: o
+              <em>GPT-OSS 120B</em>
+              abstém-se em 35,7% das perguntas (reduzindo erros para 22,3%), enquanto o <em>Gemini 3.1 Flash Lite</em>
+              responde quase tudo (58,3% de acerto, mas 39,3% de erro).
+              Com RAG, os três modelos ultrapassam 92,7% de acurácia - com destaque para o <strong>Qwen 3.8 27B
+                (95,0%)</strong>.
             </p>
             <div class="svg-wrap">
-              <svg id="svg-outcomes" role="img" aria-label="Gráfico de barras empilhadas de acerto, abstenção e erro factual"></svg>
+              <svg id="svg-outcomes" role="img"
+                aria-label="Gráfico de barras empilhadas de acerto, abstenção e erro factual"></svg>
             </div>
             <div class="chart-legend">
-              <span class="legend-item"><span class="legend-swatch" style="background:#10B981;"></span>Acerto Factual</span>
-              <span class="legend-item"><span class="legend-swatch" style="background:#94A3B8;"></span>Abstenção Segura ('unknown')</span>
-              <span class="legend-item"><span class="legend-swatch" style="background:#EF4444;"></span>Erro Factual / Alucinação</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#10B981;"></span>Acerto
+                Factual</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#94A3B8;"></span>Abstenção Segura
+                ('unknown')</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#EF4444;"></span>Erro Factual /
+                Alucinação</span>
             </div>
           </div>
 
@@ -363,18 +296,24 @@
               <div>
                 <h3>4.2 Curvas de Calibração (Diagrama de Confiabilidade Interativo)</h3>
                 <p class="chart-caption" style="margin-bottom:0;">
-                  Quando o sistema diz "80% de confiança", ele acerta 80% das vezes? Quanto mais próxima da diagonal tracejada, melhor a calibração.
+                  Quando o sistema diz "80% de confiança", ele acerta 80% das vezes? Quanto mais próxima da diagonal
+                  tracejada, melhor a calibração.
                 </p>
               </div>
               <div class="control-group">
                 <div class="segmented-control" aria-label="Modo de contexto da calibração">
-                  <button type="button" class="pill-btn active" data-ctrl="calib-mode" data-value="sem_contexto">Sem Contexto</button>
-                  <button type="button" class="pill-btn" data-ctrl="calib-mode" data-value="com_contexto">Com Contexto (RAG)</button>
+                  <button type="button" class="pill-btn active" data-ctrl="calib-mode" data-value="sem_contexto">Sem
+                    Contexto</button>
+                  <button type="button" class="pill-btn" data-ctrl="calib-mode" data-value="com_contexto">Com Contexto
+                    (RAG)</button>
                 </div>
                 <div class="segmented-control" aria-label="Modelo da calibração">
-                  <button type="button" class="pill-btn active" data-ctrl="calib-model" data-value="gemini_3_1_flash_lite">Gemini 3.1</button>
-                  <button type="button" class="pill-btn" data-ctrl="calib-model" data-value="qwen3_8_27b">Qwen 3.8</button>
-                  <button type="button" class="pill-btn" data-ctrl="calib-model" data-value="gpt_oss_120b">GPT-OSS 120B</button>
+                  <button type="button" class="pill-btn active" data-ctrl="calib-model"
+                    data-value="gemini_3_1_flash_lite">Gemini 3.1</button>
+                  <button type="button" class="pill-btn" data-ctrl="calib-model" data-value="qwen3_8_27b">Qwen
+                    3.8</button>
+                  <button type="button" class="pill-btn" data-ctrl="calib-model" data-value="gpt_oss_120b">GPT-OSS
+                    120B</button>
                 </div>
               </div>
             </div>
@@ -385,9 +324,12 @@
               <svg id="svg-calibration" role="img" aria-label="Curvas de calibração interativas"></svg>
             </div>
             <div class="chart-legend">
-              <span class="legend-item"><span class="legend-line" style="background:#EF4444;"></span>Confiança Verbalizada</span>
-              <span class="legend-item"><span class="legend-line" style="background:#F59E0B;"></span>Autoconsistência Semântica (N=3)</span>
-              <span class="legend-item"><span class="legend-line" style="background:#2563EB;"></span>Score Combinado (Regressão Logística Out-of-Fold)</span>
+              <span class="legend-item"><span class="legend-line" style="background:#EF4444;"></span>Confiança
+                Verbalizada</span>
+              <span class="legend-item"><span class="legend-line" style="background:#F59E0B;"></span>Autoconsistência
+                Semântica (N=3)</span>
+              <span class="legend-item"><span class="legend-line" style="background:#2563EB;"></span>Score Combinado
+                (Regressão Logística Out-of-Fold)</span>
             </div>
           </div>
 
@@ -395,23 +337,29 @@
           <div class="chart-card">
             <div class="chart-toolbar">
               <div>
-                <h3>4.3 Poder Discriminativo (AUROC) vs. Erro de Calibração (ECE) — IC 95% Bootstrap</h3>
+                <h3>4.3 Poder Discriminativo (AUROC) vs. Erro de Calibração (ECE) - IC 95% Bootstrap</h3>
                 <p class="chart-caption" style="margin-bottom:0;">
                   Barras de erro representam intervalos de confiança de 95% (800 reamostragens bootstrap).
                 </p>
               </div>
               <div class="segmented-control" aria-label="Modo AUROC e ECE">
-                <button type="button" class="pill-btn active" data-ctrl="auroc-mode" data-value="sem_contexto">Sem Contexto</button>
-                <button type="button" class="pill-btn" data-ctrl="auroc-mode" data-value="com_contexto">Com Contexto (RAG)</button>
+                <button type="button" class="pill-btn active" data-ctrl="auroc-mode" data-value="sem_contexto">Sem
+                  Contexto</button>
+                <button type="button" class="pill-btn" data-ctrl="auroc-mode" data-value="com_contexto">Com Contexto
+                  (RAG)</button>
               </div>
             </div>
             <div class="svg-wrap">
-              <svg id="svg-auroc-ece" role="img" aria-label="Comparativo de AUROC e ECE com intervalos de confiança"></svg>
+              <svg id="svg-auroc-ece" role="img"
+                aria-label="Comparativo de AUROC e ECE com intervalos de confiança"></svg>
             </div>
             <div class="chart-legend">
-              <span class="legend-item"><span class="legend-swatch" style="background:#EF4444;"></span>Confiança Verbalizada</span>
-              <span class="legend-item"><span class="legend-swatch" style="background:#F59E0B;"></span>Autoconsistência Semântica (N=3)</span>
-              <span class="legend-item"><span class="legend-swatch" style="background:#2563EB;"></span>Score Combinado (LogReg)</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#EF4444;"></span>Confiança
+                Verbalizada</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#F59E0B;"></span>Autoconsistência
+                Semântica (N=3)</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#2563EB;"></span>Score Combinado
+                (LogReg)</span>
             </div>
           </div>
 
@@ -419,7 +367,8 @@
           <div class="card" style="margin-bottom: 18px;">
             <h3 class="card-title">Validação Sem Vazamento: Regressão Logística (Holdout 40% vs. Out-of-Fold)</h3>
             <p style="font-size:0.82rem; color:var(--text-secondary); margin-top:0;">
-              A divisão treino/validação foi agrupada por <span class="code-chip">sample_id</span> (uma pergunta nunca aparece simultaneamente em treino e teste).
+              A divisão treino/validação foi agrupada por <span class="code-chip">sample_id</span> (uma pergunta nunca
+              aparece simultaneamente em treino e teste).
               Coeficientes padronizados mostram a contribuição relativa de cada sinal.
             </p>
             <div class="table-wrap">
@@ -448,19 +397,23 @@
               <div>
                 <h3>4.4 Fronteira Operacional: Cobertura Automatizada × Acurácia ao Cliente</h3>
                 <p class="chart-caption" style="margin-bottom:0;">
-                  Sem contexto, nenhum modelo atinge a meta de 95% de acurácia com cobertura relevante. Com RAG + Score Combinado, é possível automatizar mais de 84% mantendo ≤ 2% de erro.
+                  Sem contexto, nenhum modelo atinge a meta de 95% de acurácia com cobertura relevante. Com RAG + Score
+                  Combinado, é possível automatizar mais de 84% mantendo ≤ 2% de erro.
                 </p>
               </div>
               <div class="segmented-control" aria-label="Modo Cobertura vs Acurácia">
-                <button type="button" class="pill-btn" data-ctrl="cov-mode" data-value="sem_contexto">Sem Contexto</button>
-                <button type="button" class="pill-btn active" data-ctrl="cov-mode" data-value="com_contexto">Com Contexto (RAG)</button>
+                <button type="button" class="pill-btn" data-ctrl="cov-mode" data-value="sem_contexto">Sem
+                  Contexto</button>
+                <button type="button" class="pill-btn active" data-ctrl="cov-mode" data-value="com_contexto">Com
+                  Contexto (RAG)</button>
               </div>
             </div>
             <div class="svg-wrap">
               <svg id="svg-coverage-accuracy" role="img" aria-label="Curva cobertura por acurácia"></svg>
             </div>
             <div class="chart-legend">
-              <span class="legend-item"><span class="legend-line" style="background:#2563EB;"></span>Gemini 3.1 Flash Lite</span>
+              <span class="legend-item"><span class="legend-line" style="background:#2563EB;"></span>Gemini 3.1 Flash
+                Lite</span>
               <span class="legend-item"><span class="legend-line" style="background:#D97706;"></span>Qwen 3.8 27B</span>
               <span class="legend-item"><span class="legend-line" style="background:#059669;"></span>GPT-OSS 120B</span>
             </div>
@@ -472,23 +425,31 @@
               <div>
                 <h3>4.5 Onde o Score Mais Falha? Mapa de Calor por Segmento</h3>
                 <p class="chart-caption" style="margin-bottom:0;">
-                  Compare erros superconfiantes (nota ≥ 80% em respostas erradas) antes e depois da calibração com o Score Combinado.
+                  Compare erros superconfiantes (nota ≥ 80% em respostas erradas) antes e depois da calibração com o
+                  Score Combinado.
                 </p>
               </div>
               <div class="control-group">
                 <div class="segmented-control">
-                  <button type="button" class="pill-btn active" data-ctrl="seg-dim" data-value="question_category">Categoria</button>
-                  <button type="button" class="pill-btn" data-ctrl="seg-dim" data-value="context_length_tier">Contexto</button>
-                  <button type="button" class="pill-btn" data-ctrl="seg-dim" data-value="has_numeric_answer">Numérica</button>
+                  <button type="button" class="pill-btn active" data-ctrl="seg-dim"
+                    data-value="question_category">Categoria</button>
+                  <button type="button" class="pill-btn" data-ctrl="seg-dim"
+                    data-value="context_length_tier">Contexto</button>
+                  <button type="button" class="pill-btn" data-ctrl="seg-dim"
+                    data-value="has_numeric_answer">Numérica</button>
                 </div>
                 <div class="segmented-control">
-                  <button type="button" class="pill-btn active" data-ctrl="seg-mode" data-value="sem_contexto">Sem Contexto</button>
+                  <button type="button" class="pill-btn active" data-ctrl="seg-mode" data-value="sem_contexto">Sem
+                    Contexto</button>
                   <button type="button" class="pill-btn" data-ctrl="seg-mode" data-value="com_contexto">RAG</button>
                 </div>
                 <div class="segmented-control">
-                  <button type="button" class="pill-btn active" data-ctrl="seg-metric" data-value="overconf_error_verbalized_pct">Erro Superc. Verb.</button>
-                  <button type="button" class="pill-btn" data-ctrl="seg-metric" data-value="overconf_error_combined_pct">Erro Superc. Comb.</button>
-                  <button type="button" class="pill-btn" data-ctrl="seg-metric" data-value="accuracy_pct">Acurácia</button>
+                  <button type="button" class="pill-btn active" data-ctrl="seg-metric"
+                    data-value="overconf_error_verbalized_pct">Erro Superc. Verb.</button>
+                  <button type="button" class="pill-btn" data-ctrl="seg-metric"
+                    data-value="overconf_error_combined_pct">Erro Superc. Comb.</button>
+                  <button type="button" class="pill-btn" data-ctrl="seg-metric"
+                    data-value="accuracy_pct">Acurácia</button>
                 </div>
               </div>
             </div>
@@ -497,21 +458,19 @@
 
           <h3 class="subsection-title">Exemplos Reais de Alucinações Superconfiantes Interceptadas</h3>
           <p style="font-size:0.86rem; color:var(--text-secondary); margin-top:0;">
-            Casos em que o modelo declarou <strong>85%–100% de confiança verbalizada</strong> em uma resposta incorreta, mas a
+            Casos em que o modelo declarou <strong>85%–100% de confiança verbalizada</strong> em uma resposta incorreta,
+            mas a
             combinação com autoconsistência e calibração rebaixou o score para encaminhamento humano:
           </p>
           <div id="overconf-examples" class="example-list"></div>
         </section>
 
-        <!-- ================================================================
-             FASE 5: COMPARTILHAR (SHARE) — SIMULADOR INTERATIVO
-             ================================================================ -->
         <section id="fase-share-simulador" class="report-section">
           <div class="section-header">
-            <span class="phase-kicker">Fase 5 • Share</span>
             <h2>Simulador Interativo de Limiar Ótimo e Impacto Financeiro</h2>
             <p>
-              Ajuste o modelo, o método de confiança, o volume mensal e os custos unitários reais da sua operação. Todos os cálculos
+              Ajuste o modelo, o método de confiança, o volume mensal e os custos unitários reais da sua operação. Todos
+              os cálculos
               executam exatamente a mesma equação da análise Python:
               <span class="code-chip">Custo(τ) = N_erro(τ)·C_erro + N_revisão(τ)·C_revisão + N_total·C_API</span>.
             </p>
@@ -524,9 +483,12 @@
                 <div>
                   <div class="control-label" style="margin-bottom: 6px;">Perfis de Risco (Presets)</div>
                   <div style="display:flex; flex-wrap:wrap; gap:6px;">
-                    <button type="button" class="pill-btn preset-btn" data-ctrl="sim-preset" data-value="baixo">Baixo (5:1)</button>
-                    <button type="button" class="pill-btn preset-btn active" data-ctrl="sim-preset" data-value="medio">Médio (20:1)</button>
-                    <button type="button" class="pill-btn preset-btn" data-ctrl="sim-preset" data-value="alto">Alto (50:1)</button>
+                    <button type="button" class="pill-btn preset-btn" data-ctrl="sim-preset" data-value="baixo">Baixo
+                      (5:1)</button>
+                    <button type="button" class="pill-btn preset-btn active" data-ctrl="sim-preset"
+                      data-value="medio">Médio (20:1)</button>
+                    <button type="button" class="pill-btn preset-btn" data-ctrl="sim-preset" data-value="alto">Alto
+                      (50:1)</button>
                   </div>
                 </div>
 
@@ -558,18 +520,21 @@
                 </div>
 
                 <div class="sim-field">
-                  <label for="sim-volume">Volume Mensal <span id="sim-val-vol" class="val-pill">100.000 / mês</span></label>
+                  <label for="sim-volume">Volume Mensal <span id="sim-val-vol" class="val-pill">100.000 /
+                      mês</span></label>
                   <input id="sim-volume" type="range" min="10000" max="500000" step="10000" value="100000" />
                 </div>
 
                 <div class="sim-field">
-                  <label for="sim-cost-error">Custo por Erro ao Cliente <span id="sim-val-err" class="val-pill">R$ 120</span></label>
+                  <label for="sim-cost-error">Custo por Erro ao Cliente <span id="sim-val-err" class="val-pill">R$
+                      120</span></label>
                   <input id="sim-cost-error" type="range" min="10" max="500" step="5" value="120" />
                   <div class="hint"><span id="sim-val-ratio">Razão 20,0:1</span> (C_erro / C_revisão)</div>
                 </div>
 
                 <div class="sim-field">
-                  <label for="sim-cost-review">Custo por Revisão Humana <span id="sim-val-rev" class="val-pill">R$ 6,00</span></label>
+                  <label for="sim-cost-review">Custo por Revisão Humana <span id="sim-val-rev" class="val-pill">R$
+                      6,00</span></label>
                   <input id="sim-cost-review" type="range" min="2" max="40" step="0.5" value="6" />
                 </div>
 
@@ -579,7 +544,8 @@
                     <input id="sim-manual-toggle" type="checkbox" aria-label="Ativar limiar manual" />
                   </div>
                   <div id="sim-manual-wrap" style="opacity:0.45; margin-top:8px;">
-                    <label for="sim-manual-tau">Limiar τ manual <span id="sim-val-manual-tau" class="val-pill">0,94</span></label>
+                    <label for="sim-manual-tau">Limiar τ manual <span id="sim-val-manual-tau"
+                        class="val-pill">0,94</span></label>
                     <input id="sim-manual-tau" type="range" min="0" max="1" step="0.01" value="0.94" disabled />
                   </div>
                 </div>
@@ -612,8 +578,10 @@
 
                 <div class="cost-bar-wrap">
                   <div class="cost-bar-header">
-                    <span>Economia vs. 100% Humano: <strong id="sim-savings-human" style="color:var(--color-success);">-R$ 307.510 (51,3%)</strong></span>
-                    <span id="sim-savings-unfilt" style="color:var(--text-secondary); font-weight:600; font-size:0.76rem;"></span>
+                    <span>Economia vs. 100% Humano: <strong id="sim-savings-human"
+                        style="color:var(--color-success);">-R$ 307.510 (51,3%)</strong></span>
+                    <span id="sim-savings-unfilt"
+                      style="color:var(--text-secondary); font-weight:600; font-size:0.76rem;"></span>
                   </div>
                   <div class="cost-bar-track" role="presentation">
                     <div id="cost-bar-review" class="cost-seg-review" style="width: 30%;"></div>
@@ -623,34 +591,38 @@
                   <div id="cost-comp-legend" style="margin-top:6px; font-size:0.76rem; color:var(--text-muted);"></div>
                 </div>
 
-                <div class="svg-wrap" style="background:var(--bg-page); border:1px solid var(--border-light); border-radius:var(--radius-md); padding:10px;">
-                  <svg id="svg-sim-cost" role="img" aria-label="Curva interativa de custo operacional total por limiar"></svg>
+                <div class="svg-wrap"
+                  style="background:var(--bg-page); border:1px solid var(--border-light); border-radius:var(--radius-md); padding:10px;">
+                  <svg id="svg-sim-cost" role="img"
+                    aria-label="Curva interativa de custo operacional total por limiar"></svg>
                 </div>
                 <div class="chart-legend" style="margin-top:0;">
-                  <span class="legend-item"><span class="legend-swatch" style="background:#059669; border-radius:999px;"></span>Limiar Ótimo (τ*)</span>
-                  <span class="legend-item"><span class="legend-swatch" style="background:#EF4444; border-radius:999px;"></span>IA Sem Filtro (τ = 0)</span>
-                  <span class="legend-item"><span class="legend-swatch" style="background:#D97706; border-radius:999px;"></span>Limiar Manual (quando ativo)</span>
-                  <span class="legend-item"><span class="legend-line" style="background:#64748B;"></span>Baseline 100% Revisão Humana</span>
+                  <span class="legend-item"><span class="legend-swatch"
+                      style="background:#059669; border-radius:999px;"></span>Limiar Ótimo (τ*)</span>
+                  <span class="legend-item"><span class="legend-swatch"
+                      style="background:#EF4444; border-radius:999px;"></span>IA Sem Filtro (τ = 0)</span>
+                  <span class="legend-item"><span class="legend-swatch"
+                      style="background:#D97706; border-radius:999px;"></span>Limiar Manual (quando ativo)</span>
+                  <span class="legend-item"><span class="legend-line" style="background:#64748B;"></span>Baseline 100%
+                    Revisão Humana</span>
                 </div>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- ================================================================
-             FASE 6: AGIR (ACT) — ALTERNATIVAS, PLANO, LIMITAÇÕES E PRÓXIMOS PASSOS
-             ================================================================ -->
         <section id="fase-act" class="report-section">
           <div class="section-header">
-            <span class="phase-kicker">Fase 6 • Act</span>
-            <h2>Agir: Arquiteturas Alternativas, Recomendação e Plano de Ação</h2>
+            <h2>Arquiteturas Alternativas, Recomendação e Plano de Ação</h2>
             <p>
-              Consolidamos o comparativo de soluções alternativas (com prós e contras), a política recomendada por perfil de risco,
+              Consolidamos o comparativo de soluções alternativas (com prós e contras), a política recomendada por
+              perfil de risco,
               o cronograma de implantação, as limitações transparentes e os entregáveis futuros sugeridos.
             </p>
           </div>
 
-          <h3 class="subsection-title" style="margin-top: 8px;">6.1 Comparação de Soluções Alternativas (Prós e Contras)</h3>
+          <h3 class="subsection-title" style="margin-top: 8px;">6.1 Comparação de Soluções Alternativas (Prós e Contras)
+          </h3>
           <div class="grid-3" style="margin-bottom: 18px;">
             <div class="arch-card">
               <span class="badge badge-slate" style="align-self:flex-start;">Alternativa A</span>
@@ -693,11 +665,13 @@
                 <strong style="color:var(--color-success);">Prós:</strong>
                 <ul>
                   <li><strong>Menor custo total no Qwen + RAG (R$ 288.039/mês)</strong> com 92,0% de automação.</li>
-                  <li>Aciona autoconsistência em apenas <strong>10,0%</strong> dos chamados (zona cinzenta), cortando 64% do gasto de API vs. Alt. B.</li>
+                  <li>Aciona autoconsistência em apenas <strong>10,0%</strong> dos chamados (zona cinzenta), cortando
+                    64% do gasto de API vs. Alt. B.</li>
                 </ul>
                 <strong style="color:var(--color-danger);">Contras:</strong>
                 <ul>
-                  <li>Exige orquestração de 3 limiares (<code>τ_low</code>, <code>τ_high</code>, <code>τ_comb</code>) e monitoramento contínuo.</li>
+                  <li>Exige orquestração de 3 limiares (<code>τ_low</code>, <code>τ_high</code>, <code>τ_comb</code>) e
+                    monitoramento contínuo.</li>
                 </ul>
               </div>
             </div>
@@ -705,11 +679,15 @@
 
           <div class="card" style="margin-bottom: 18px;">
             <div class="chart-toolbar">
-              <h3 class="card-title" style="margin:0;">Comparativo Quantitativo das 3 Arquiteturas (Modo RAG — 100k chamados/mês)</h3>
+              <h3 class="card-title" style="margin:0;">Comparativo Quantitativo das 3 Arquiteturas (Modo RAG - 100k
+                chamados/mês)</h3>
               <div class="segmented-control" aria-label="Cenário de risco das arquiteturas">
-                <button type="button" class="pill-btn" data-ctrl="arch-scen" data-value="baixo_risco_5x">Baixo (5:1)</button>
-                <button type="button" class="pill-btn active" data-ctrl="arch-scen" data-value="medio_risco_20x">Médio (20:1)</button>
-                <button type="button" class="pill-btn" data-ctrl="arch-scen" data-value="alto_risco_50x">Alto (50:1)</button>
+                <button type="button" class="pill-btn" data-ctrl="arch-scen" data-value="baixo_risco_5x">Baixo
+                  (5:1)</button>
+                <button type="button" class="pill-btn active" data-ctrl="arch-scen" data-value="medio_risco_20x">Médio
+                  (20:1)</button>
+                <button type="button" class="pill-btn" data-ctrl="arch-scen" data-value="alto_risco_50x">Alto
+                  (50:1)</button>
               </div>
             </div>
             <div class="table-wrap">
@@ -752,67 +730,42 @@
             </div>
           </div>
 
-          <div class="card" style="margin-bottom: 18px;">
-            <h3 class="card-title">6.3 Plano de Ação Recomendado (O Quê, Quem e Quando)</h3>
-            <div class="table-wrap">
-              <table class="data-table">
-                <thead>
-                  <tr>
-                    <th>Prazo</th>
-                    <th>Ação Específica</th>
-                    <th>Responsável</th>
-                    <th>Métrica de Sucesso</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Semanas 1–2</strong></td>
-                    <td>Implantar pipeline <strong>Qwen 3.8 27B + RAG + Estágio 1</strong> em modo <em>shadow</em> (sem envio automático), coletando 1.000 chamados reais rotulados internamente.</td>
-                    <td>Engenharia de IA &amp; Time de Dados</td>
-                    <td>Base interna rotulada para recalibrar coeficientes da Regressão Logística em PT-BR.</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Semanas 3–4</strong></td>
-                    <td>Ativar <strong>Roteamento em Cascata</strong> com limiar conservador inicial e fila assistida de revisão humana para a zona cinzenta e abstenções.</td>
-                    <td>Product Manager de IA &amp; Operações CX</td>
-                    <td>Erro ao cliente &le; 2,0% e queda inicial &ge; 40% na fila manual N1.</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Mês 2+</strong></td>
-                    <td>Monitorar semanalmente o <em>drift</em> de calibração (ECE por categoria), expandir a base RAG nos temas de maior transbordo e reavaliar endpoints pagos com <code>logprobs</code>.</td>
-                    <td>Analytics / BI &amp; Curadoria de Conhecimento</td>
-                    <td>ECE sustentado &lt; 0,05 e avanço progressivo da automação segura.</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
 
           <div class="grid-2">
             <div class="callout warn" style="margin:0;">
-              <strong>6.4 Limitações Metodológicas Transparentes</strong>
+              <strong>6.3 Limitações Metodológicas Transparentes</strong>
               <ul style="margin: 8px 0 0; padding-left: 18px; font-size:0.86rem;">
-                <li><strong>Domínio e idioma:</strong> O <code>HaluEval</code> contém perguntas factuais enciclopédicas em inglês; métricas reais podem diferir em suporte corporativo em português.</li>
-                <li><strong>RAG perfeito (<em>oracle context</em>):</strong> Nosso modo com contexto sempre fornece o parágrafo correto; em produção, falhas de busca vetorial adicionam ruído.</li>
-                <li><strong>Ausência de <code>logprobs</code>:</strong> Os três endpoints gratuitos testados bloquearam <code>logprobs</code>; modelos pagos compatíveis podem fortalecer o Estágio 1.</li>
-                <li><strong>Premissas de custo:</strong> Valores de erro (R$ 30–300) e revisão (R$ 6, assumindo revisão humana 100% eficaz) são simulações ajustáveis no painel interativo acima.</li>
+                <li><strong>Domínio e idioma:</strong> O <code>HaluEval</code> contém perguntas factuais enciclopédicas
+                  em inglês; métricas reais podem diferir em suporte corporativo em português.</li>
+                <li><strong>RAG perfeito (<em>oracle context</em>):</strong> Nosso modo com contexto sempre fornece o
+                  parágrafo correto; em produção, falhas de busca vetorial adicionam ruído.</li>
+                <li><strong>Ausência de <code>logprobs</code>:</strong> Os três endpoints gratuitos testados bloquearam
+                  <code>logprobs</code>; modelos pagos compatíveis podem fortalecer o Estágio 1.
+                </li>
+                <li><strong>Premissas de custo:</strong> Valores de erro (R$ 30–300) e revisão (R$ 6, assumindo revisão
+                  humana 100% eficaz) são simulações ajustáveis no painel interativo acima.</li>
               </ul>
             </div>
             <div class="callout success" style="margin:0;">
-              <strong>6.5 Entregáveis Adicionais para Exploração Futura</strong>
+              <strong>6.4 Entregáveis Adicionais para Exploração Futura</strong>
               <ul style="margin: 8px 0 0; padding-left: 18px; font-size:0.86rem;">
-                <li><strong>Coleta piloto em PT-BR:</strong> Repetir o protocolo com 500 tickets reais anonimizados da empresa para calibrar o score no vocabulário interno.</li>
-                <li><strong>Experimento de RAG ruidoso:</strong> Inserir documentos distratores e ausência parcial de contexto para testar robustez de <em>groundedness</em>.</li>
-                <li><strong>Benchmark com <code>logprobs</code> pagos:</strong> Incluir modelos via endpoint pago (ex.: OpenAI API / OpenRouter) medindo ganho marginal no Estágio 1 da cascata.</li>
-                <li><strong>Painel contínuo de <em>Calibration Drift</em>:</strong> Monitoramento automatizado semanal de ECE, taxa de abstenção e viés de automação dos revisores humanos.</li>
+                <li><strong>Coleta piloto em PT-BR:</strong> Repetir o protocolo com 500 tickets reais anonimizados da
+                  empresa para calibrar o score no vocabulário interno.</li>
+                <li><strong>Experimento de RAG ruidoso:</strong> Inserir documentos distratores e ausência parcial de
+                  contexto para testar robustez de <em>groundedness</em>.</li>
+                <li><strong>Benchmark com <code>logprobs</code> pagos:</strong> Incluir modelos via endpoint pago (ex.:
+                  OpenAI API / OpenRouter) medindo ganho marginal no Estágio 1 da cascata.</li>
+                <li><strong>Painel contínuo de <em>Calibration Drift</em>:</strong> Monitoramento automatizado semanal
+                  de ECE, taxa de abstenção e viés de automação dos revisores humanos.</li>
               </ul>
             </div>
           </div>
         </section>
 
         <footer class="site-footer">
-          <span>Estudo de Caso — Google Data Analytics Capstone • Entregáveis em Português (PT-BR)</span>
-          <span>Dados gerados em Python e consolidados via <span class="code-chip">src/build_web_assets.py</span></span>
+          <span>Estudo de Caso - Google Data Analytics Capstone • Entregáveis em Português (PT-BR)</span>
+          <span>Dados gerados em Python via <span class="code-chip">src/metrics_and_costs.py</span> e <span
+              class="code-chip">reports/assets/analytics_payload.js</span></span>
         </footer>
       </div>
     </main>
@@ -821,4 +774,5 @@
   <script src="assets/analytics_payload.js"></script>
   <script src="assets/report_app.js"></script>
 </body>
+
 </html>

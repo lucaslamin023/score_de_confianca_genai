@@ -534,7 +534,7 @@ def _build_data_dictionary(
     """Gera o dicionário de dados em Markdown (PT-BR) para documentação do estudo."""
     total_raw = int(inventory_df["total_registros"].sum())
     lines = [
-        "# Dicionário de Dados e Relatório de Preparação — Etapa 1",
+        "# Dicionário de Dados e Relatório de Preparação - Etapa 1",
         "",
         "## 1. Fonte de Dados e Justificativa Metodológica",
         (

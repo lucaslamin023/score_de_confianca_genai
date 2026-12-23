@@ -467,7 +467,7 @@ def execute_batch_call(
                 wait_s = _parse_retry_wait_seconds(err_str, backoffs[attempt])
                 print(
                     f"[RETRY {attempt + 1}/{len(backoffs)}] {cfg.model_key} ({context_mode}/{call_kind}): "
-                    f"{type(exc).__name__} — aguardando {wait_s:.1f}s..."
+                    f"{type(exc).__name__} - aguardando {wait_s:.1f}s..."
                 )
                 time.sleep(wait_s)
             else:
